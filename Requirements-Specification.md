@@ -9,7 +9,7 @@
 8. [ViewHabitEvent](#use-case-8---viewhabitevent)
 9. [EditHabitEvent](#use-case-9---edithabitevent)
 10. [CreateNewUserProfile](#use-case-10---createnewuserprofile)
-11. 
+11. [SignIntoAccount](#use-case-11---signintoaccount)
 12. 
 13. 
 14. 
