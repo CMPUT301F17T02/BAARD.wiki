@@ -153,7 +153,7 @@
 | Preconditions | The type of habit and habit event exists.|
 | Postconditions | none |
 | Basic Flow | <ol><li>Participant views habit type and list of habit events</li><li>Participant selects a habit event</li><li>Participant can view the specific habit event and all of its details</li><li>Participant exits</li></ol> |
-| Exceptions |  1.1. Fails to bring up habits<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. Fails to bring up details of habits from database<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. System goes back to previous screen<br>|
+| Exceptions |  1. Fails to bring up habits<br>2. Fails to bring up details of habits from database<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. System goes back to previous screen|
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -171,7 +171,7 @@
 | Preconditions | The type of habit and habit event exists.|
 | Postconditions | none |
 | Basic Flow | <ol><li>Participant views habit type and list of habit events</li><li>Participant selects a habit event and presses "edit"</li><li>Participant can edit the date, comment, picture, and event location for the habit event</li><li>Participant presses "save"</li></ol> |
-| Exceptions |  1.1. Fails to bring up habits<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. Fails to bring up details of habits from database<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1. Fail to get current location if adding in that way<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1 - Database is unable to save the changes made to habit event|
+| Exceptions |  1. Fails to bring up habits<br>2. Fails to bring up details of habits from database<br>3. Fail to get current location if adding in that way<br>4. Database is unable to save the changes made to habit event|
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -188,7 +188,7 @@
 | Preconditions | Not currently signed in. |
 | Postconditions | User profile exists in database |
 | Basic Flow | <ol><li>Participant selects "sign up"</li><li>Participant enters name, username, email and password </li><li>New user profile is added to the database and participant is automatically signed in</li></ol> |
-| Exceptions |  2.1. Username and/or email already exists in database. Participant is asked to come up with a new username and/or email. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. Email entered is invalid. Participant is asked to enter a valid email address.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1. Database unable to add new user profile. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1 - Database is unable to save the changes made to habit event|
+| Exceptions |  2. Username and/or email already exists in database. Participant is asked to come up with a new username and/or email. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. Email entered is invalid. Participant is asked to enter a valid email address.<br>3. Database unable to add new user profile. <br>4. Database is unable to save the changes made to habit event|
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -205,7 +205,7 @@
 | Preconditions | Account must exist (username/email) |
 | Postconditions | Participant can access account features |
 | Basic Flow | <ol><li>Participant enters in their username and password</li><li>Participant selects "sign in" </li><li>Participant can access app features with personal account details</li></ol> |
-| Exceptions |  3.1. Unable to sign user into account|
+| Exceptions |  3. Unable to sign user into account|
 | Qualities | |
 | Constraints|  |
 | Includes | | 
