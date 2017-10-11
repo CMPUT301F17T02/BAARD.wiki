@@ -1,1 +1,0 @@
-# Glossary and Information
