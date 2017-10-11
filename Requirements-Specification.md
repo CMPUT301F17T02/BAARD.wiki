@@ -1,4 +1,24 @@
-## USE CASE 1 - CreateNewHabit 
+##  Use cases:
+1. [CreateNewHabit](#use-case-1---createnewhabit)
+2. [DeleteHabit](#use-case-2---deletehabit)
+3. [EditHabit](#use-case-3---edithabit)
+4. [ViewHabit](#use-case-4---viewhabit)
+5. 
+6. 
+7. 
+8. 
+9. 
+10. 
+11. 
+12. 
+13. 
+14. 
+15. 
+16. 
+
+***
+
+## USE CASE 1 - CreateNewHabit
 
 | Use Case Name | CreateNewHabit |
 | ------------- | -------------- |
@@ -70,4 +90,3 @@
 | Notes |  | 
 
 ***
-
