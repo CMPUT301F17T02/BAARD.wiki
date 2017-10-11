@@ -1,3 +1,3 @@
 Done with Draw.io. PNG connected. Image version below.
 
-![](BAARD/doc/UI_Mockup.png)
+![](https://github.com/CMPUT301F17T02/BAARD/blob/master/doc/UI_Mockup.png)
