@@ -7,7 +7,7 @@
 6. [AddNewHabitEvent](#use-case-6---addnewhabitevent)
 7. [DeleteHabitEvent](#use-case-7---deletehabitevent)
 8. [ViewHabitEvent](#use-case-8---viewhabitevent)
-9. 
+9. [EditHabitEvent](#use-case-9---edithabitevent)
 10. 
 11. 
 12. 
