@@ -3,7 +3,7 @@
 2. [DeleteHabit](#use-case-2---deletehabit)
 3. [EditHabit](#use-case-3---edithabit)
 4. [ViewHabit](#use-case-4---viewhabit)
-5. 
+5. [ViewDailyHabit](#use-case-5---viewdailyhabits)
 6. 
 7. 
 8. 
@@ -84,6 +84,24 @@
 | Basic Flow | <ol><li>Participant presses “view” button </li> <li>System lists the details of the habit</li> <li>Participant views records with habit event details, statistical view, and add habit event button. --> a) User hits add new habit event button, takes them to add new habit event page (continued in use case 6)</li> <li>Participant views record</li> <li>Participant exits view screen</li> </ol> |
 | Exceptions |  2. If system fails to bring up data to view<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1 System displays error message<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2 System goes back to previous screen|
 | Qualities | View has a visual and statistical habit status indicator to show how closely the participant is following the plan|
+| Constraints| |
+| Includes | | 
+| Extends | | 
+| Notes |  | 
+
+***
+
+## USE CASE 5 - ViewDailyHabits
+| Use Case Name | ViewDailyHabits |
+| ------------- | -------------- |
+| Participating actors | Participant |
+| Goal | View habits that need to be done for the day |
+| Trigger | Participant’s opens front page (or selects “today’s habits”) |
+| Preconditions | Habits for the day exist in the database |
+| Postconditions | None |
+| Basic Flow | <ol><li>Participant selects “today’s habits”</li> <li>System lists all the habits that should be completed today.</li> <li>Participant exits view screen</li> </ol> |
+| Exceptions |  1. If system fails to bring up data to view <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2. System goes back to previous screen|
+| Qualities | |
 | Constraints| |
 | Includes | | 
 | Extends | | 
