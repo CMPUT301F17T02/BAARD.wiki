@@ -20,6 +20,7 @@ Part 5 -- complete code
 - Offline capability -- discussed by entire team and implemented. 
 - Everyone is making both UI and backend for experience and even distribution of the workload.
 - People with be broken up in groups of maximum 2 people, so that weight is evenly distributed. Teammates can help each other on various concepts as needed. 
+- Note "due dates" are approximate deadlines to achieve things by, that way there is buffer time when things go wrong.
 
 ### Grouping of concepts:
 - Profile account creation -- 2 people
@@ -29,11 +30,9 @@ Part 5 -- complete code
 - Maps -- 2 people
 
 ### Breakdown for Part 3 (Monday, Oct 23):
-Object-Oriented Analysis and Design:
-Document your initial object-oriented analysis and design using a UML class diagram (or diagrams), focusing on the most important anticipated classes, interfaces, and relationships. Include detail on key attributes and methods. Include notes on the use of design patterns among the classes. Add notes if the purpose of a class or interface is likely not clear to an outsider. The diagram(s) may be reverse engineered from the code, but must be edited, arranged, and selective (not a raw dump). The diagram(s) must be neat and tidy, and drawn well using computer tools and embedded as image(s) in your team wiki. The diagram(s) will likely evolve.
-
-Unit Testing:
-Write runnable unit tests for your model classes. Code is required, but the implementation of the model classes need not be complete.
+- Document OOD with UML diagrams (focus on important classes, interfaces and relationships)
+- Note details on key attributes, methods, use of design patterns among the classes, and add notes if the purpose of a class or interface is likely not clear to an outsider.
+- Write unit tests for model classes with code. Implementation of model classes does not need to be complete
 
 ### Breakdown for Part 4 (Monday, Nov 13):
 *By Oct 29*
