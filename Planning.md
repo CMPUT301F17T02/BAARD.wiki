@@ -1,11 +1,11 @@
 ### Hard Deadlines:
-Project Part 2 - Planning - Friday, 13 October 2017, 4:00 PM
+**Project Part 2** - Planning - Friday, 13 October 2017, 4:00 PM
 
-Project Part 3 - Testing - Monday, 23 October 2017, 4:00 PM
+**Project Part 3** - Testing - Monday, 23 October 2017, 4:00 PM
 
-Project Part 4 - Code - Monday, 13 November 2017, 4:00 PM
+**Project Part 4** - Code - Monday, 13 November 2017, 4:00 PM
 
-Project Part 5 - Complete Code - Monday, 4 December 2017, 4:00 PM
+**Project Part 5** - Complete Code - Monday, 4 December 2017, 4:00 PM
 
 ### Distribution of workload:
 - Offline capability -- discussed by entire team and implemented. 
