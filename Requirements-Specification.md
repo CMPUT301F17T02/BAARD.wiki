@@ -201,7 +201,7 @@
 | ------------- | -------------- |
 | Participating actors | Participant |
 | Goal | Participant signs into their account |
-| Trigger | On start, participant selects "sign ip" |
+| Trigger | On start, participant selects "sign up" |
 | Preconditions | Account must exist (username/email) |
 | Postconditions | Participant can access account features |
 | Basic Flow | <ol><li>Participant enters in their username and password</li><li>Participant selects "sign in" </li><li>Participant can access app features with personal account details</li></ol> |
