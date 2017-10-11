@@ -126,3 +126,21 @@
 | Notes |  | 
 
 ***
+
+## USE CASE 7 - DeleteHabitEvent
+| Use Case Name | DeleteHabitEvent |
+| ------------- | -------------- |
+| Participating actors | Participant |
+| Goal | Delete habit event |
+| Trigger | Participant selects “Delete habit event” |
+| Preconditions | The type of habit and habit event exists and the habit has to be viewed.|
+| Postconditions | Habit event and associated images/data removed from database |
+| Basic Flow | <ol><li>Participant selects a habit event and presses "delete"</li><li>Habit event is deleted from database</li><li></ol> |
+| Exceptions |  2. If system fails to delete habit from database<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. System goes back to previous screen<br>|
+| Qualities | |
+| Constraints|  |
+| Includes | | 
+| Extends | | 
+| Notes |  | 
+
+***
