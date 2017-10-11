@@ -50,3 +50,24 @@
 | Includes | | 
 | Extends | | 
 | Notes | Exceptions, pre and post conditions could be different depending on whether or not data is pulled from remote or local. | 
+
+***
+
+## USE CASE 4 - ViewHabit
+| Use Case Name | ViewHabit |
+| ------------- | -------------- |
+| Participating actors | Participant |
+| Goal | View habit in the database |
+| Trigger | Participant selects “view” button |
+| Preconditions | The habit exists in the database |
+| Postconditions | None |
+| Basic Flow | <ol><li>Participant presses “view” button </li> <li>System lists the details of the habit</li> <li>Participant views records with habit event details, statistical view, and add habit event button. --> a) User hits add new habit event button, takes them to add new habit event page (continued in use case 6)</li> <li>Participant views record</li> <li>Participant exits view screen</li> </ol> |
+| Exceptions |  2. If system fails to bring up data to view<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1 System displays error message<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2 System goes back to previous screen|
+| Qualities | View has a visual and statistical habit status indicator to show how closely the participant is following the plan|
+| Constraints| |
+| Includes | | 
+| Extends | | 
+| Notes |  | 
+
+***
+
