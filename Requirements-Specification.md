@@ -144,7 +144,6 @@
 | Notes |  | 
 
 ***
-
 ## USE CASE 8 - ViewHabitEvent
 | Use Case Name | ViewHabitEvent |
 | ------------- | -------------- |
@@ -155,6 +154,24 @@
 | Postconditions | none |
 | Basic Flow | <ol><li>Participant views habit type and list of habit events</li><li>Participant selects a habit event</li><li>Participant can view the specific habit event and all of its details</li><li>Participant exits</li></ol> |
 | Exceptions |  1.1. Fails to bring up habits<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. Fails to bring up details of habits from database<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. System goes back to previous screen<br>|
+| Qualities | |
+| Constraints|  |
+| Includes | | 
+| Extends | | 
+| Notes |  | 
+
+***
+
+## USE CASE 9 - EditHabitEvent
+| Use Case Name | EditHabitEvent |
+| ------------- | -------------- |
+| Participating actors | Participant |
+| Goal | Edit habit event and details/image |
+| Trigger | Participant selects “edit habit event” |
+| Preconditions | The type of habit and habit event exists.|
+| Postconditions | none |
+| Basic Flow | <ol><li>Participant views habit type and list of habit events</li><li>Participant selects a habit event and presses "edit"</li><li>Participant can edit the date, comment, picture, and event location for the habit event</li><li>Participant presses "save"</li></ol> |
+| Exceptions |  1.1. Fails to bring up habits<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. Fails to bring up details of habits from database<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1. Fail to get current location if adding in that way<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1 - Database is unable to save the changes made to habit event|
 | Qualities | |
 | Constraints|  |
 | Includes | | 
