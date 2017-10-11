@@ -5,7 +5,7 @@
 4. [ViewHabit](#use-case-4---viewhabit)
 5. [ViewDailyHabit](#use-case-5---viewdailyhabits)
 6. [AddNewHabitEvent](#use-case-6---addnewhabitevent)
-7. 
+7. [DeleteHabitEvent](#use-case-7---deletehabitevent)
 8. 
 9. 
 10. 
