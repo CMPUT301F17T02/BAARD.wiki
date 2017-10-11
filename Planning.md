@@ -1,5 +1,3 @@
-# Planning page
-
 ### Hard Deadlines:
 Project Part 2 - Friday, 13 October 2017, 4:00 PM
 
