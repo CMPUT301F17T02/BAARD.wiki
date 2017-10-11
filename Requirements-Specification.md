@@ -102,7 +102,7 @@
 | Basic Flow | <ol><li>Participant selects “today’s habits”</li> <li>System lists all the habits that should be completed today.</li> <li>Participant exits view screen</li> </ol> |
 | Exceptions |  1. If system fails to bring up data to view <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2. System goes back to previous screen|
 | Qualities | |
-| Constraints| |
+| Constraints| Only the habits for the day are shown on this screen. |
 | Includes | | 
 | Extends | | 
 | Notes |  | 
