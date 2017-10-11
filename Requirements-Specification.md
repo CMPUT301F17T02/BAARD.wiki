@@ -8,7 +8,7 @@
 7. [DeleteHabitEvent](#use-case-7---deletehabitevent)
 8. [ViewHabitEvent](#use-case-8---viewhabitevent)
 9. [EditHabitEvent](#use-case-9---edithabitevent)
-10. [CreateNewUserProfile]()#use-case-10---createnewuserprofile)
+10. [CreateNewUserProfile](#use-case-10---createnewuserprofile)
 11. 
 12. 
 13. 
