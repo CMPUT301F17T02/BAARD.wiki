@@ -1,4 +1,4 @@
-##  Use cases:
+#  Use cases:
 1. [CreateNewHabit](#use-case-1---createnewhabit)
 2. [DeleteHabit](#use-case-2---deletehabit)
 3. [EditHabit](#use-case-3---edithabit)
