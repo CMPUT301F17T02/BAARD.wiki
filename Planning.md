@@ -22,38 +22,23 @@ Part 5 -- complete code
 - People with be broken up in groups of maximum 2 people, so that weight is evenly distributed. Teammates can help each other on various concepts as needed. 
 
 ### Grouping of concepts:
-Profile account creation -- 2 people
-
-Habit -- 2 people 
-
-Habit event -- 2 people 
-
-Following/social -- 2 people
-
-Maps -- 2 people
-
+- Profile account creation -- 2 people
+- Habit -- 2 people 
+- Habit event -- 2 people 
+- Following/social -- 2 people
+- Maps -- 2 people
 
 ### Breakdown for Part 4:
-Use Cases 10 - 11 -- user profile information
-
-Use Cases 1 - 4 -- create, edit, view and delete habits
-
-Use Cases 6 - 9 -- create, edit, view and delete habit events (WITHOUT adding current location, leave placeholder 
+- Use Cases 10 - 11 -- user profile information
+- Use Cases 1 - 4 -- create, edit, view and delete habits
+- Use Cases 6 - 9 -- create, edit, view and delete habit events (WITHOUT adding current location, leave placeholder 
 for this (China))
-
-Use Cases 12 -- view habit history
-
-Offline feature
+- Use Cases 12 -- view habit history
+- Offline feature
 
 ### Breakdown for Part 5:
-Use Case 5 -- view daily habits
-
-Use Cases 13 - 14 -- ask and accept follow requests
-
-Use Case 15 -- view list of people you follow and their habits
-
-Use Cases 6 - 9 -- habit events WITH map functionality
-
-Use Case 16 -- view map with habit events
-
-
+- Use Case 5 -- view daily habits
+- Use Cases 13 - 14 -- ask and accept follow requests
+- Use Case 15 -- view list of people you follow and their habits
+- Use Cases 6 - 9 -- habit events WITH map functionality
+- Use Case 16 -- view map with habit events
