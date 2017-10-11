@@ -188,7 +188,24 @@
 | Preconditions | Not currently signed in. |
 | Postconditions | User profile exists in database |
 | Basic Flow | <ol><li>Participant selects "sign up"</li><li>Participant enters name, username, email and password </li><li>New user profile is added to the database and participant is automatically signed in</li></ol> |
-| Exceptions |  2.1. Usernme and/or email already exists in database. Participant is asked to come up with a new username and/or email. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. Email entered is invalid. Participant is asked to enter a valid email address.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1. Database unable to add new user profile. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1 - Database is unable to save the changes made to habit event|
+| Exceptions |  2.1. Username and/or email already exists in database. Participant is asked to come up with a new username and/or email. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. Email entered is invalid. Participant is asked to enter a valid email address.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1. Database unable to add new user profile. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1 - Database is unable to save the changes made to habit event|
+| Qualities | |
+| Constraints|  |
+| Includes | | 
+| Extends | | 
+| Notes |  | 
+
+***
+## USE CASE 11 - SignIntoAccount
+| Use Case Name | SignIntoAccount |
+| ------------- | -------------- |
+| Participating actors | Participant |
+| Goal | Participant signs into their account |
+| Trigger | On start, participant selects "sign ip" |
+| Preconditions | Account must exist (username/email) |
+| Postconditions | Participant can access account features |
+| Basic Flow | <ol><li>Participant enters in their username and password</li><li>Participant selects "sign in" </li><li>Participant can access app features with personal account details</li></ol> |
+| Exceptions |  3.1. Unable to sign user into account|
 | Qualities | |
 | Constraints|  |
 | Includes | | 
