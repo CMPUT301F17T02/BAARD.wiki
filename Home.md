@@ -1,11 +1,11 @@
-*CMPUT 301 Project Repo*
+**CMPUT 301 Project Repo**
 
-Bianca Angotti (bangotti)
+**B**ianca Angotti (bangotti)
 
-Andrew McKernan (amckerna)
+**A**ndrew McKernan (amckerna)
 
-Adam Narten (anarten)
+**A**dam Narten (anarten)
 
-Randi Derbyshire (rderbysh)
+**R**andi Derbyshire (rderbysh)
 
-Daniel Choi (minsoung)
+**D**aniel Choi (minsoung)
