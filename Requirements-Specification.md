@@ -4,7 +4,7 @@
 3. [EditHabit](#use-case-3---edithabit)
 4. [ViewHabit](#use-case-4---viewhabit)
 5. [ViewDailyHabit](#use-case-5---viewdailyhabits)
-6. 
+6. [AddNewHabitEvent](#use-case-6---addnewhabitevent)
 7. 
 8. 
 9. 
@@ -103,6 +103,25 @@
 | Exceptions |  1. If system fails to bring up data to view <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2. System goes back to previous screen|
 | Qualities | |
 | Constraints| Only the habits for the day are shown on this screen. |
+| Includes | | 
+| Extends | | 
+| Notes |  | 
+
+***
+
+## USE CASE 6 - AddNewHabitEvent
+| Use Case Name | AddNewHabitEvent |
+| ------------- | -------------- |
+| Participating actors | Participant |
+| Goal | Record that a habit was completed |
+| Trigger | Participant selects “Add new habit event” |
+| Preconditions | The type of habit exists |
+| Postconditions | Database is updated with new habit event |
+| Basic Flow | <ol><li>Participant selects “add new habit event”</li><li>System prompts participant to fill required information</li><li>Participant selects type of habit from dropdown of options</li><li>Participant can add date/time completed and optional comment</li><li>Participant can add optional current location</li><li>Participant can add optional photograph</li><li>Participant presses “save”</li>
+</ol> |
+| Exceptions |  2. If system fails to bring up habits to select<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. System goes back to previous screen<br>4. If system fails to retrieve current GPS location<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2. System goes back to previous screen<br>5. If system fails to save habit event in database<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.2. System goes back to previous screen<br>6. If photograph is larger than 65536 bytes<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2. System returns to step 5|
+| Qualities | |
+| Constraints| <ul><li>Cannot create habit event day to be before habit start date</li><li>Comment can have no more than 20 characters</li><li>System administrator limits storage of image to be under 65536 bytes</li></ul> |
 | Includes | | 
 | Extends | | 
 | Notes |  | 
