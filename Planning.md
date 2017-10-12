@@ -21,7 +21,7 @@
 - Maps -- 2 people
 
 ### Breakdown for Part 3 (Monday, Oct 23):
-- Document OOD with UML diagrams (focus on important classes, interfaces and relationships)
+- Document OOD (object oriented design) with UML diagrams (focus on important classes, interfaces and relationships)
 - Note details on key attributes, methods, use of design patterns among the classes, and add notes if the purpose of a class or interface is likely not clear to an outsider.
 - Write unit tests for model classes with code. Implementation of model classes does not need to be complete
 
