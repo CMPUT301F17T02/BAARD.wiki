@@ -19,6 +19,11 @@ The interval at which a Habit should be performed, recorded by creating Habit Ev
 ### Daily Habit
 A Habit that requires the creation of a Habit Event by the end of the current day in order to meet the frequency requirements.
 
+### Follow Request
+A request that is sent from one Participant to another to allow the sending Participant access to view the recipient's Habits and Habit statistics, as well as the most recent Habit Event associated with that Habit.
+
+### Map
+A geographical map of the surrounding area. The Map can be used to view the locations of completed Habit Events of both the Participant's Habit Events and Habit Events of followed Participants, depending on filter settings. 
 ***
 ## Information Sources
 
