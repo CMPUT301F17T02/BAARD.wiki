@@ -66,7 +66,7 @@
 | Basic Flow | <ol> <li>Participant presses “edit” button</li> <li>System lists the details of habit  </li> <li>Participant edits various fields of the habit</li> <li>Participant presses “save” button</li> <li>Habit is saved in the database</li></ol> |
 | Exceptions | 2. If system fails to bring up data to edit <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. System displays error message<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. System goes back to previous screen<br> 5. If system fails to save edited record to the database<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1. System displays error message<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.2. System goes back to previous screen |
 | Qualities | |
-| Constraints|<ul><li>Date cannot be edited to be earlier than original date</li><li>Title must be unique</li><li>Title must be no more than 20 characters</li><li>Habit reason must be no more than 30 characters</li><li>Participant must enter the days of the week that it should regularly occur</li></ul>|
+| Constraints|<ul><li>If there are existing habit events, the "habit start date" cannot be later than the first habit event.</li><li>Title must be unique</li><li>Title must be no more than 20 characters</li><li>Habit reason must be no more than 30 characters</li><li>Participant must enter the days of the week that it should regularly occur</li></ul>|
 | Includes | | 
 | Extends | | 
 | Notes | Exceptions, pre and post conditions could be different depending on whether or not data is pulled from remote or local. | 
