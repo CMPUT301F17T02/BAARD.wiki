@@ -1,5 +1,4 @@
 ## Definitions
-***
 
 ### Participant
 A user of the application on the client side. 
@@ -24,7 +23,9 @@ A request that is sent from one Participant to another to allow the sending Part
 
 ### Map
 A geographical map of the surrounding area. The Map can be used to view the locations of completed Habit Events of both the Participant's Habit Events and Habit Events of followed Participants, depending on filter settings. 
+
 ***
+
 ## Information Sources
 
 - As noted in the LICENSE.md and in the footer, our team is utilizing the Apache License Version 2.0 (January 2004).
