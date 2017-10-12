@@ -1,4 +1,5 @@
 ## Definitions
+***
 
 ### Participant
 A user of the application on the client side. 
@@ -18,6 +19,7 @@ The interval at which a Habit should be performed, recorded by creating Habit Ev
 ### Daily Habit
 A Habit that requires the creation of a Habit Event by the end of the current day in order to meet the frequency requirements.
 
+***
 ## Information Sources
 
 - As noted in the LICENSE.md and in the footer, our team is utilizing the Apache License Version 2.0 (January 2004).
