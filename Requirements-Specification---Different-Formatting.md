@@ -64,8 +64,8 @@
 | Trigger | Participant selects “edit” button |
 | Preconditions | The habit exists in the database |
 | Postconditions | Habit’s new details are saved to the database associated with the participant account |
-| Basic Flow | <ol> <li>System lists the details of habit  </li> <li>Participant edits various fields of the habit</li> <li>Participant presses “save” button</li> <li>Habit is saved in the database</li></ol> |
-| Exceptions | 2. If system fails to bring up data to edit <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. System displays error<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. System terminates user case<br> 5. If system fails to save edited record to the database<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1. System displays error<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.2. System terminates use case |
+| Basic Flow | <ul><li>1. System lists the details of habit</li><li>2. Participant edits various fields of the habit</li><li>3. Participant presses “save” button</li><li>4. Habit is saved in the database</li></ul> |
+| Exceptions | <ul><li>2. If system fails to bring up data to edit<ul><li>2.1. System displays error</li><li>2.2. System terminates use case</li></ul></li><li>5. If system fails to save edited record to the database<ul><li>5.1. System displays error</li><li>5.2. System terminates use case</li></ul></li></ul> |
 | Qualities | |
 | Constraints|<ul><li>If there are existing habit events, the "habit start date" cannot be later than the first habit event.</li><li>Title must be unique</li><li>Title must be no more than 20 characters</li><li>Habit reason must be no more than 30 characters</li><li>Participant must enter the days of the week that it should regularly occur</li></ul>|
 | Includes | | 
