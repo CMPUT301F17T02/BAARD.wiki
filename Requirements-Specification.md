@@ -136,8 +136,8 @@
 | Trigger | Participant selects “Delete habit event” |
 | Preconditions | The type of habit and habit event exists and the habit has to be viewed.|
 | Postconditions | Habit event and associated images/data removed from database |
-| Basic Flow | <ol><li>Participant selects a habit event and presses "delete"</li><li>Habit event is deleted from database</li></ol> |
-| Exceptions |  2. If system fails to delete habit from database<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. System goes back to previous screen<br>|
+| Basic Flow | <ul><li>1. System prompts participant to make sure the habit event wants to be erased.</li><li>2. Participant presses “yes”</li><li>3. Habit event is removed from database</li></ul> |
+| Exceptions |  <ul><li>2. If system fails to delete habit even from database<ul><li>2.1. System displays error</li><li>2.2. System terminates use case</li></ul></li></ul>|
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -153,8 +153,8 @@
 | Trigger | Participant selects “view habit event” |
 | Preconditions | The type of habit and habit event exists.|
 | Postconditions | none |
-| Basic Flow | <ol><li>Participant views habit type and list of habit events</li><li>Participant selects a habit event</li><li>Participant can view the specific habit event and all of its details</li><li>Participant exits</li></ol> |
-| Exceptions |  1. Fails to bring up habits<br>2. Fails to bring up details of habits from database<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. System goes back to previous screen|
+| Basic Flow | <ul><li>1. System displays view habit event and its details</li><li>2. Participant can view the specific habit event and all of its details</li><li>3. Participant exits</li></ul> |
+| Exceptions |  <ul><li>1. If system fails to bring up habits<ul><li>1.1. System displays error</li><li>1.2. System terminates the use case</li></ul></li><li>2. If system fails to bring up details of habit event from database<ul><li>2.1. System displays error</li><li>2.2. System terminates the use case</li></ul></li></ul>|
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -171,10 +171,10 @@
 | Trigger | Participant selects “edit habit event” |
 | Preconditions | The type of habit and habit event exists.|
 | Postconditions | none |
-| Basic Flow | <ol><li>Participant views habit type and list of habit events</li><li>Participant selects a habit event and presses "edit"</li><li>Participant can edit the date, comment, picture, and event location for the habit event</li><li>Participant presses "save"</li></ol> |
-| Exceptions |  1. Fails to bring up habits<br>2. Fails to bring up details of habits from database<br>3. Fail to get current location if adding in that way<br>4. Database is unable to save the changes made to habit event|
+| Basic Flow | <ul><li>1. Participant can edit the date, comment, picture, and event location for the habit event</li><li>2. Participant presses “save”</li></ul> |
+| Exceptions |  <ul><li>1. If system fails to get current location if adding in that way<ul><li>1.1. System displays error</li><li>1.2. System terminates the use case</li></ul></li><li>2. If system is unable to save the changes made to the habit event to the database<ul><li>2.1. System displays error</li><li>2.2. System terminates the use case</li></ul></li></ul>|
 | Qualities | |
-| Constraints|  |
+| Constraints| <ul><li>Cannot have two habit events on the same day</li><li>Cannot change habit event day to be before habit start date</li><li>Comment can have no more than 20 characters</li><li>System administrator limits storage of image to be under 65536 bytes</li></ul> |
 | Includes | | 
 | Extends | | 
 | Notes |  | 
@@ -188,8 +188,8 @@
 | Trigger | On start, participant selects "sign up" |
 | Preconditions | Not currently signed in. |
 | Postconditions | User profile exists in database |
-| Basic Flow | <ol><li>Participant selects "sign up"</li><li>Participant enters name, username, email and password </li><li>New user profile is added to the database and participant is automatically signed in</li></ol> |
-| Exceptions |  2. Username and/or email already exists in database. Participant is asked to come up with a new username and/or email. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. Email entered is invalid. Participant is asked to enter a valid email address.<br>3. Database unable to add new user profile.|
+| Basic Flow | <ul><li>1. System prompts participant to enter information required to create a user profile</li><li>2. Participant enters name, username, email, and password</li><li>3. System validates if the name and username exists in the database</li><li>4. System validates if the email entered is valid</li><li>5. New user profile is added to the database and participant is automatically signed in</li></ul> |
+| Exceptions |  <ul><li>3. If username and email already exists in database<ul><li>3.1. System displays error</li><li>3.2. System returns to step 1</li></ul></li><li>4. If email is invalid<ul><li>4.1. System displays error</li><li>4.2. System returns to step 1</li></ul></li><li>5. If system is unable to add new user profile to the database<ul><li>5.1. System displays error</li><li>5.2. System terminates the use case</li></ul></li></ul>|
 | Qualities | |
 | Constraints|  |
 | Includes | | 
