@@ -245,7 +245,7 @@
 | Constraints|  |
 | Includes | | 
 | Extends | | 
-| Notes | <ul><li>pending requests are received when a user goes back online if they were in offline mode</li></ul> | 
+| Notes | Pending requests are received when a user goes back online if they were in offline mode | 
 
 ***
 ## USE CASE 14 - RespondToFollowRequest
@@ -262,7 +262,7 @@
 | Constraints| <ul><li>Cannot send follow request if offline</li></ul> |
 | Includes | | 
 | Extends | | 
-| Notes | <ul><li>This is a one way follow request, accepting does not mean Participant1 is following Participant2 as well</li></ul> | 
+| Notes | This is a one way follow request, accepting does not mean Participant1 is following Participant2 as well | 
 
 ***
 ## USE CASE 15 - ViewFollowedUserHabits
@@ -296,7 +296,7 @@
 | Constraints| <ul><li>Need to be online to view locations of followed user’s activity</li><li>Would need a local map to view locations of personal activities if offline</li><ul> |
 | Includes | | 
 | Extends | | 
-| Notes | <ul><li>As wow factor -- you can click on a map point and view the habit event details</li><ul> | 
+| Notes | As wow factor -- you can click on a map point and view the habit event details | 
 
 ***
 ## USE CASE 17 - ResetPassword
