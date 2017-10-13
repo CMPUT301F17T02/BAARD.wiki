@@ -205,7 +205,8 @@
 | Trigger | On start, participant selects "sign up" |
 | Preconditions | Account must exist (username/email) |
 | Postconditions | Participant can access account features |
-| Basic Flow | <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li><li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li><li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li><li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Basic Flow | <ul><li>1. System prompts participant to enter username and password</li><li>2. Participant enters in their username and password</li><li>3. Participant selects “sign in”</li><li>4. System validates if username and password is valid</li><li>5. System displays main screen</li></ul> |
+| Exceptions |  <ul><li>4. If username does not exist or password is incorrect<ul><li>4.1. System displays error</li><li>4.2. System returns to step 1</li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -218,11 +219,11 @@
 | ------------- | -------------- |
 | Participating actors | Participant |
 | Goal | Participant view their habit event history |
-| Trigger | Participant selects “Delete habit event” |
-| Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
+| Trigger | Participant selects “habit event history” |
+| Preconditions | Habits exist to display |
 | Postconditions | Habit event and associated images/data removed from database |
-| Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
-| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li><li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li><li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li><li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Basic Flow | <ul><li>1. Habit events are displayed in reverse chronological order (recent are first)</li><li>2. Participant can choose to filter habit history to show a particular type of habit or based on habit events whose comment text contains a given word.</li><li>3. Participant exits this view</li></ul> |
+| Exceptions |  <ul><li>1. If system cannot pull habit history from database<ul><li>1.1. System displays error</li><li>1.2. System terminates the use case</li></ul></li><li>2. If system fails to filter based on user input<ul><li>2.1. System displays error</li><li>2.2. System returns to step 1</li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -230,21 +231,22 @@
 | Notes |  | 
 
 ***
-## USE CASE 13 - DeleteHabitEvent
-| Use Case Name | DeleteHabitEvent |
+## USE CASE 13 - AskToFollow
+| Use Case Name | AskToFollow |
 | ------------- | -------------- |
-| Participating actors | Participant |
-| Goal | Delete habit event |
-| Trigger | Participant selects “Delete habit event” |
-| Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
-| Postconditions | Habit event and associated images/data removed from database |
-| Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
-| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li><li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li><li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li><li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Participating actors | Participant1, Participant2 |
+| Goal | Participant2 can view another participant’s habits |
+| Trigger | Participant1 selects “follow” of Participant2. |
+| Preconditions | Multiple participants exist.<br>Participant1 is viewing list of other users. |
+| Postconditions | Participant1 requests to follow Participant2 |
+| Basic Flow | <ul><li>1. Follow request is sent to Participant2</li></ul> |
+| Exceptions |  <ul><li>1. If system fails to send follow request to Participant2
+<ul><li>1.1. System displays error</li><li>1.2. System terminates the use case</li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
 | Extends | | 
-| Notes |  | 
+| Notes | <ul><li>pending requests are received when a user goes back online if they were in offline mode</li></ul> | 
 
 ***
 ## USE CASE 14 - DeleteHabitEvent
