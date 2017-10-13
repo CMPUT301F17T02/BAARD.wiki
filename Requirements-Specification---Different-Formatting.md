@@ -119,7 +119,7 @@
 | Preconditions | The type of habit exists |
 | Postconditions | Database is updated with new habit event |
 | Basic Flow | <ul><li>1. System prompts participant to fill required information</li><li>2. Participant selects type of habit from dropdown of options</li><li>3. Participant can add date/time completed and optional comment</li><li>4. Participant can add optional current location</li><li>5. Participant can add optional photograph</li><li>6. Participant presses “save”</li></ul> |
-| Exceptions | <ul><li>2. If system fails to bring up habits to select<ul><li>2.1. System displays error</li><li>2.2. System terminates use case</li></ul></li>li>4. If system fails to retrieve current GPS location<ul><li>4.1. System displays error</li><li>4.2. System terminates use case</li></ul></li>li>5. If system fails to save habit event in database<ul><li>5.1. System displays error</li><li>5.2. System terminates use case</li></ul></li>li>6. If photograph is larger than 65536 bytes<ul><li>6.1. System displays error</li><li>6.2. System returns to step 5</li></ul></li></ul> |
+| Exceptions | <ul><li>2. If system fails to bring up habits to select<ul><li>2.1. System displays error</li><li>2.2. System terminates use case</li></ul></li><li>4. If system fails to retrieve current GPS location<ul><li>4.1. System displays error</li><li>4.2. System terminates use case</li></ul></li><li>5. If system fails to save habit event in database<ul><li>5.1. System displays error</li><li>5.2. System terminates use case</li></ul></li><li>6. If photograph is larger than 65536 bytes<ul><li>6.1. System displays error</li><li>6.2. System returns to step 5</li></ul></li></ul> |
 | Qualities | |
 | Constraints| <ul><li>Cannot create habit event day to be before habit start date</li><li>Comment can have no more than 20 characters</li><li>System administrator limits storage of image to be under 65536 bytes</li></ul> |
 | Includes | | 
@@ -137,7 +137,7 @@
 | Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
 | Postconditions | Habit event and associated images/data removed from database |
 | Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
-| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li><li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li><li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li><li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -154,7 +154,7 @@
 | Preconditions | The type of habit and habit event exists.|
 | Postconditions | none |
 | Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
-| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li><li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li><li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li><li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -172,7 +172,7 @@
 | Preconditions | The type of habit and habit event exists.|
 | Postconditions | none |
 | Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
-| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul>|
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li><li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li><li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li><li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul>|
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -189,7 +189,7 @@
 | Preconditions | Not currently signed in. |
 | Postconditions | User profile exists in database |
 | Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
-| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li><li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li><li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li><li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -205,7 +205,7 @@
 | Trigger | On start, participant selects "sign up" |
 | Preconditions | Account must exist (username/email) |
 | Postconditions | Participant can access account features |
-| Basic Flow | <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Basic Flow | <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li><li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li><li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li><li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -222,7 +222,7 @@
 | Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
 | Postconditions | Habit event and associated images/data removed from database |
 | Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
-| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li><li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li><li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li><li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -239,7 +239,7 @@
 | Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
 | Postconditions | Habit event and associated images/data removed from database |
 | Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
-| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li><li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li><li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li><li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -256,7 +256,7 @@
 | Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
 | Postconditions | Habit event and associated images/data removed from database |
 | Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
-| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li><li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li><li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li><li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -273,7 +273,7 @@
 | Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
 | Postconditions | Habit event and associated images/data removed from database |
 | Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
-| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li><li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li><li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li><li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -290,7 +290,7 @@
 | Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
 | Postconditions | Habit event and associated images/data removed from database |
 | Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
-| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li><li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li><li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li><li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -307,7 +307,7 @@
 | Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
 | Postconditions | Habit event and associated images/data removed from database |
 | Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
-| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li><li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li><li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li><li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
