@@ -240,8 +240,7 @@
 | Preconditions | Multiple participants exist.<br>Participant1 is viewing list of other users. |
 | Postconditions | Participant1 requests to follow Participant2 |
 | Basic Flow | <ul><li>1. Follow request is sent to Participant2</li></ul> |
-| Exceptions |  <ul><li>1. If system fails to send follow request to Participant2<ul>
-<li>1.1. System displays error</li><li>1.2. System terminates the use case</li></ul></li></ul> |
+| Exceptions |  <ul><li>1. If system fails to send follow request to Participant2<ul><li>1.1. System displays error</li><li>1.2. System terminates the use case</li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
