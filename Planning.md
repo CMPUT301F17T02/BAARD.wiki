@@ -27,7 +27,7 @@
 
 ### Breakdown for Part 4 (Monday, Nov 13):
 *By Oct 29*
-- Use Cases 10 - 11 -- user profile information 
+- Use Cases 10 - 11, 17 -- user profile information 
 - Use Cases 1 - 4 -- create, edit, view and delete habits
 
 *By Nov 5* 
