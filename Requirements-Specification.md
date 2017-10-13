@@ -29,7 +29,13 @@
 | Preconditions | None |
 | Postconditions | New habit is added to the database associated with the participant account |
 | Basic Flow | <ol><li>Participant presses “create new habit” button</li><li>System prompts user to enter information such as title, reason, date to start, plan for what days of the week the habit should regularly occur. </li><li>Participant enters in corresponding information about the habit.</li><li>Participant presses save.</li><li>Habit is saved to database.</li></ol>|
-| Exceptions | 4. If participant fails to meet the constraints for the information entered.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1 System displays error.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2. System returns to step 3.<br>5. If habit fails to save to database.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1 System displays error.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.2 System terminates the use case |
+| Exceptions | 
+4. If participant fails to meet the constraints for the information entered.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1 System displays error.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2. System returns to step 3.<br>
+5. If habit fails to save to database.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+5.1 System displays error.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+5.2 System terminates the use case |
 | Qualities | |
 | Constraints| <ul><li>Date to start must be current date or future date</li><li>Title must be unique (user cannot have two “jump rope” habits)</li><li>Title must be no more than 20 characters</li><li>Habit reason must be no more than 30 characters</li><li>Participant must enter the title, habit reason and date to start</li><li>Participant must enter the days of the week that it should regularly occur</li></ul>|
 | Includes | | 
@@ -64,8 +70,8 @@
 | Trigger | Participant selects “edit” button |
 | Preconditions | The habit exists in the database |
 | Postconditions | Habit’s new details are saved to the database associated with the participant account |
-| Basic Flow | <ol> <li>Participant presses “edit” button</li> <li>System lists the details of habit  </li> <li>Participant edits various fields of the habit</li> <li>Participant presses “save” button</li> <li>Habit is saved in the database</li></ol> |
-| Exceptions | 2. If system fails to bring up data to edit <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. System displays error message<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. System goes back to previous screen<br> 5. If system fails to save edited record to the database<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1. System displays error message<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.2. System goes back to previous screen |
+| Basic Flow | <ol> <li>System lists the details of habit  </li> <li>Participant edits various fields of the habit</li> <li>Participant presses “save” button</li> <li>Habit is saved in the database</li></ol> |
+| Exceptions | 2. If system fails to bring up data to edit <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. System displays error<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. System terminates user case<br> 5. If system fails to save edited record to the database<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1. System displays error<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.2. System terminates use case |
 | Qualities | |
 | Constraints|<ul><li>If there are existing habit events, the "habit start date" cannot be later than the first habit event.</li><li>Title must be unique</li><li>Title must be no more than 20 characters</li><li>Habit reason must be no more than 30 characters</li><li>Participant must enter the days of the week that it should regularly occur</li></ul>|
 | Includes | | 
@@ -82,7 +88,7 @@
 | Trigger | Participant selects “view” button |
 | Preconditions | The habit exists in the database |
 | Postconditions | None |
-| Basic Flow | <ol><li>Participant presses “view” button </li> <li>System lists the details of the habit</li> <li>Participant views records with habit event details, statistical view, and add habit event button. --> a) User hits add new habit event button, takes them to add new habit event page (continued in use case 6)</li> <li>Participant views record</li> <li>Participant exits view screen</li> </ol> |
+| Basic Flow | <ol><li>System lists the details of the habit</li> <li>Participant views records with habit event details, statistical view, and add habit event button. --> a) User hits add new habit event button, takes them to add new habit event page (continued in use case 6)</li> <li>Participant views record</li> <li>Participant exits view screen</li> </ol> |
 | Exceptions |  2. If system fails to bring up data to view<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1 System displays error message<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2 System goes back to previous screen|
 | Qualities | View has a visual and statistical habit status indicator to show how closely the participant is following the plan|
 | Constraints| |
@@ -214,3 +220,4 @@
 | Notes |  | 
 
 ***
+## Use
