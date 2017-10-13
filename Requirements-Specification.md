@@ -205,8 +205,8 @@
 | Trigger | On start, participant selects "sign up" |
 | Preconditions | Account must exist (username/email) |
 | Postconditions | Participant can access account features |
-| Basic Flow | <ol><li>Participant enters in their username and password</li><li>Participant selects "sign in" </li><li>Participant can access app features with personal account details</li></ol> |
-| Exceptions |  2. Unable to sign user into account. System goes back to main page and asks user to try again. |
+| Basic Flow | <ul><li>1. System prompts participant to enter username and password</li><li>2. Participant enters in their username and password</li><li>3. Participant selects “sign in”</li><li>4. System validates if username and password is valid</li><li>5. System displays main screen</li></ul> |
+| Exceptions |  <ul><li>4. If username does not exist or password is incorrect<ul><li>4.1. System displays error</li><li>4.2. System returns to step 1</li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
