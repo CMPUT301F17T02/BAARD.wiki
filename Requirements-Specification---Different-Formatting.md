@@ -100,8 +100,8 @@
 | Trigger | Participant’s opens front page (or selects “today’s habits”) |
 | Preconditions | Habits for the day exist in the database |
 | Postconditions | None |
-| Basic Flow | <ol><li>Participant selects “today’s habits”</li> <li>System lists all the habits that should be completed today.</li> <li>Participant exits view screen</li> </ol> |
-| Exceptions |  1. If system fails to bring up data to view <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2. System goes back to previous screen|
+| Basic Flow | <ul><li>1. System lists all the habits that should be completed today.</li><li>2. Participant views all the habits that should be completed today</li><li>3. Participant exits the view screen</li></ul> |
+| Exceptions | <ul><li>1. If system fails to bring up data to view<ul><li>1.1. System displays error</li><li>1.2. System terminates use case</li></ul></li></ul> |
 | Qualities | |
 | Constraints| Only the habits for the day are shown on this screen. |
 | Includes | | 
@@ -118,8 +118,8 @@
 | Trigger | Participant selects “Add new habit event” |
 | Preconditions | The type of habit exists |
 | Postconditions | Database is updated with new habit event |
-| Basic Flow | <ol><li>Participant selects “add new habit event”</li><li>System prompts participant to fill required information</li><li>Participant selects type of habit from dropdown of options</li><li>Participant can add date/time completed and optional comment</li><li>Participant can add optional current location</li<li>Participant can add optional photograph</li><li>Participant presses “save”</li></ol> |
-| Exceptions |  2. If system fails to bring up habits to select<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. System goes back to previous screen<br>4. If system fails to retrieve current GPS location<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2. System goes back to previous screen<br>5. If system fails to save habit event in database<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.2. System goes back to previous screen<br>6. If photograph is larger than 65536 bytes<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2. System returns to step 5|
+| Basic Flow | <ul><li>1. System prompts participant to fill required information</li><li>2. Participant selects type of habit from dropdown of options</li><li>3. Participant can add date/time completed and optional comment</li><li>4. Participant can add optional current location</li><li>5. Participant can add optional photograph</li><li>6. Participant presses “save”</li></ul> |
+| Exceptions | <ul><li>2. If system fails to bring up habits to select<ul><li>2.1. System displays error</li><li>2.2. System terminates use case</li></ul></li>li>4. If system fails to retrieve current GPS location<ul><li>4.1. System displays error</li><li>4.2. System terminates use case</li></ul></li>li>5. If system fails to save habit event in database<ul><li>5.1. System displays error</li><li>5.2. System terminates use case</li></ul></li>li>6. If photograph is larger than 65536 bytes<ul><li>6.1. System displays error</li><li>6.2. System returns to step 5</li></ul></li></ul> |
 | Qualities | |
 | Constraints| <ul><li>Cannot create habit event day to be before habit start date</li><li>Comment can have no more than 20 characters</li><li>System administrator limits storage of image to be under 65536 bytes</li></ul> |
 | Includes | | 
@@ -134,10 +134,10 @@
 | Participating actors | Participant |
 | Goal | Delete habit event |
 | Trigger | Participant selects “Delete habit event” |
-| Preconditions | The type of habit and habit event exists and the habit has to be viewed.|
+| Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
 | Postconditions | Habit event and associated images/data removed from database |
-| Basic Flow | <ol><li>Participant selects a habit event and presses "delete"</li><li>Habit event is deleted from database</li></ol> |
-| Exceptions |  2. If system fails to delete habit from database<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. System displays error message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. System goes back to previous screen<br>|
+| Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -153,8 +153,8 @@
 | Trigger | Participant selects “view habit event” |
 | Preconditions | The type of habit and habit event exists.|
 | Postconditions | none |
-| Basic Flow | <ol><li>Participant views habit type and list of habit events</li><li>Participant selects a habit event</li><li>Participant can view the specific habit event and all of its details</li><li>Participant exits</li></ol> |
-| Exceptions |  1. Fails to bring up habits<br>2. Fails to bring up details of habits from database<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. System goes back to previous screen|
+| Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -171,8 +171,8 @@
 | Trigger | Participant selects “edit habit event” |
 | Preconditions | The type of habit and habit event exists.|
 | Postconditions | none |
-| Basic Flow | <ol><li>Participant views habit type and list of habit events</li><li>Participant selects a habit event and presses "edit"</li><li>Participant can edit the date, comment, picture, and event location for the habit event</li><li>Participant presses "save"</li></ol> |
-| Exceptions |  1. Fails to bring up habits<br>2. Fails to bring up details of habits from database<br>3. Fail to get current location if adding in that way<br>4. Database is unable to save the changes made to habit event|
+| Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul>|
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -188,8 +188,8 @@
 | Trigger | On start, participant selects "sign up" |
 | Preconditions | Not currently signed in. |
 | Postconditions | User profile exists in database |
-| Basic Flow | <ol><li>Participant selects "sign up"</li><li>Participant enters name, username, email and password </li><li>New user profile is added to the database and participant is automatically signed in</li></ol> |
-| Exceptions |  2. Username and/or email already exists in database. Participant is asked to come up with a new username and/or email. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. Email entered is invalid. Participant is asked to enter a valid email address.<br>3. Database unable to add new user profile. <br>4. Database is unable to save the changes made to habit event|
+| Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -205,8 +205,109 @@
 | Trigger | On start, participant selects "sign up" |
 | Preconditions | Account must exist (username/email) |
 | Postconditions | Participant can access account features |
-| Basic Flow | <ol><li>Participant enters in their username and password</li><li>Participant selects "sign in" </li><li>Participant can access app features with personal account details</li></ol> |
-| Exceptions |  3. Unable to sign user into account|
+| Basic Flow | <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Qualities | |
+| Constraints|  |
+| Includes | | 
+| Extends | | 
+| Notes |  | 
+
+***
+## USE CASE 12 - DeleteHabitEvent
+| Use Case Name | DeleteHabitEvent |
+| ------------- | -------------- |
+| Participating actors | Participant |
+| Goal | Delete habit event |
+| Trigger | Participant selects “Delete habit event” |
+| Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
+| Postconditions | Habit event and associated images/data removed from database |
+| Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Qualities | |
+| Constraints|  |
+| Includes | | 
+| Extends | | 
+| Notes |  | 
+
+***
+## USE CASE 13 - DeleteHabitEvent
+| Use Case Name | DeleteHabitEvent |
+| ------------- | -------------- |
+| Participating actors | Participant |
+| Goal | Delete habit event |
+| Trigger | Participant selects “Delete habit event” |
+| Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
+| Postconditions | Habit event and associated images/data removed from database |
+| Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Qualities | |
+| Constraints|  |
+| Includes | | 
+| Extends | | 
+| Notes |  | 
+
+***
+## USE CASE 14 - DeleteHabitEvent
+| Use Case Name | DeleteHabitEvent |
+| ------------- | -------------- |
+| Participating actors | Participant |
+| Goal | Delete habit event |
+| Trigger | Participant selects “Delete habit event” |
+| Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
+| Postconditions | Habit event and associated images/data removed from database |
+| Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Qualities | |
+| Constraints|  |
+| Includes | | 
+| Extends | | 
+| Notes |  | 
+
+***
+## USE CASE 15 - DeleteHabitEvent
+| Use Case Name | DeleteHabitEvent |
+| ------------- | -------------- |
+| Participating actors | Participant |
+| Goal | Delete habit event |
+| Trigger | Participant selects “Delete habit event” |
+| Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
+| Postconditions | Habit event and associated images/data removed from database |
+| Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Qualities | |
+| Constraints|  |
+| Includes | | 
+| Extends | | 
+| Notes |  | 
+
+***
+## USE CASE 16 - DeleteHabitEvent
+| Use Case Name | DeleteHabitEvent |
+| ------------- | -------------- |
+| Participating actors | Participant |
+| Goal | Delete habit event |
+| Trigger | Participant selects “Delete habit event” |
+| Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
+| Postconditions | Habit event and associated images/data removed from database |
+| Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
+| Qualities | |
+| Constraints|  |
+| Includes | | 
+| Extends | | 
+| Notes |  | 
+
+***
+## USE CASE 17 - DeleteHabitEvent
+| Use Case Name | DeleteHabitEvent |
+| ------------- | -------------- |
+| Participating actors | Participant |
+| Goal | Delete habit event |
+| Trigger | Participant selects “Delete habit event” |
+| Preconditions | The type of habit and habit event exists and the habit has to be viewed.<br>The habit event is viewed. (use case 8)|
+| Postconditions | Habit event and associated images/data removed from database |
+| Basic Flow | <ul><li>1. </li><li>2. </li><li>3. </li><li>4. </li><li>5. </li><li>6. </li></ul> |
+| Exceptions |  <ul><li>2. <ul><li>2.1. </li><li>2.2. </li></ul></li>li>4. <ul><li>4.1. </li><li>4.2. </li></ul></li>li>5. <ul><li>5.1. </li><li>5.2. </li></ul></li>li>6. <ul><li>6.1. </li><li>6.2. </li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
