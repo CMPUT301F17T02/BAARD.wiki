@@ -82,8 +82,8 @@
 | Trigger | Participant selects “view” button |
 | Preconditions | The habit exists in the database |
 | Postconditions | None |
-| Basic Flow | <ol><li>System lists the details of the habit</li> <li>Participant views records with habit event details, statistical view, and add habit event button. --> a) User hits add new habit event button, takes them to add new habit event page (continued in use case 6)</li> <li>Participant views record</li> <li>Participant exits view screen</li> </ol> |
-| Exceptions |  2. If system fails to bring up data to view<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1 System displays error message<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2 System goes back to previous screen|
+| Basic Flow | <ul><li>1. System lists the details of the habit</li><li>2. Participant views records with habit event details, statistical view, and add habit event button.</li><li>3. Participant views record</li><li>4. Participant exits view screen</li></ul> |
+| Exceptions | <ul><li>2. If system fails to bring up data to view<ul><li>2.1. System displays error</li><li>2.2. System goes terminates use case</li></ul></li><li>3. If user hits add new habit event button<ul><li>3.1 System goes to use case 6</li></ul></li></ul>|
 | Qualities | View has a visual and statistical habit status indicator to show how closely the participant is following the plan|
 | Constraints| |
 | Includes | | 
