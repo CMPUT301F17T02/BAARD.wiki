@@ -1,3 +1,26 @@
+#  Use cases:
+1. [CreateNewHabit](#use-case-1---createnewhabit)
+2. [DeleteHabit](#use-case-2---deletehabit)
+3. [EditHabit](#use-case-3---edithabit)
+4. [ViewHabit](#use-case-4---viewhabit)
+5. [ViewDailyHabit](#use-case-5---viewdailyhabits)
+6. [AddNewHabitEvent](#use-case-6---addnewhabitevent)
+7. [DeleteHabitEvent](#use-case-7---deletehabitevent)
+8. [ViewHabitEvent](#use-case-8---viewhabitevent)
+9. [EditHabitEvent](#use-case-9---edithabitevent)
+10. [CreateNewUserProfile](#use-case-10---createnewuserprofile)
+11. [SignIntoAccount](#use-case-11---signintoaccount)
+12. [ViewHabitEventHistory](#use-case-12---viewhabiteventhistory)
+13. [AskToFollow](#use-case-13---asktofollow)
+14. [RespondToFollowRequest](#use-case-14---respondtofollowrequest)
+15. [ViewFollowedUserHabits](#use-case-15---viewfolloweduserhabits)
+16. [ViewMap](#use-case-16---viewmap)
+17. [ResetPassword](#use-case-17---resetpassword)
+
+***
+
+## USE CASE 1 - CreateNewHabit
+
 | Use Case Name | CreateNewHabit |
 | ------------- | -------------- |
 | Participating actors | Participant |
