@@ -42,5 +42,4 @@
 - Use Case 15 -- view list of people you follow and their habits
 
 *By Nov 26*
-- Use Case 16 -- view map with habit event
 - Use Case 16 -- view map with habit events
