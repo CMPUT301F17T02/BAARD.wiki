@@ -187,8 +187,8 @@
 | Trigger | On start, participant selects "sign up" |
 | Preconditions | Not currently signed in. |
 | Postconditions | User profile exists in database |
-| Basic Flow | <ul><li>1. System prompts participant to enter information required to create a user profile</li><li>2. Participant enters name, username, email, and password</li><li>3. System validates if the name and username exists in the database</li><li>4. System validates if the email entered is valid</li><li>5. New user profile is added to the database and participant is automatically signed in</li></ul> |
-| Exceptions |  <ul><li>3. If username and email already exists in database<ul><li>3.1. System displays error</li><li>3.2. System returns to step 1</li></ul></li><li>4. If email is invalid<ul><li>4.1. System displays error</li><li>4.2. System returns to step 1</li></ul></li><li>5. If system is unable to add new user profile to the database<ul><li>5.1. System displays error</li><li>5.2. System terminates the use case</li></ul></li></ul>|
+| Basic Flow | <ul><li>1. System prompts participant to enter information required to create a user profile</li><li>2. Participant enters name and username</li><li>3. System validates if the name and username exists in the database</li><li>4. New user profile is added to the database and participant is automatically signed in</li></ul> |
+| Exceptions |  <ul><li>3. If username already exists in database<ul><li>3.1. System displays error</li><li>3.2. System returns to step 1</li></ul></li><li>4. If system is unable to add new user profile to the database<ul><li>4.1. System displays error</li><li>4.2. System terminates the use case</li></ul></li></ul>|
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -202,10 +202,10 @@
 | Participating actors | Participant |
 | Goal | Participant signs into their account |
 | Trigger | On start, participant selects "sign up" |
-| Preconditions | Account must exist (username/email) |
+| Preconditions | Account must exist (username) |
 | Postconditions | Participant can access account features |
-| Basic Flow | <ul><li>1. System prompts participant to enter username and password</li><li>2. Participant enters in their username and password</li><li>3. Participant selects “sign in”</li><li>4. System validates if username and password is valid</li><li>5. System displays main screen</li></ul> |
-| Exceptions |  <ul><li>4. If username does not exist or password is incorrect<ul><li>4.1. System displays error</li><li>4.2. System returns to step 1</li></ul></li></ul> |
+| Basic Flow | <ul><li>1. System prompts participant to enter username</li><li>2. Participant enters in their username</li><li>3. Participant selects “sign in”</li><li>4. System validates if username is valid</li><li>5. System displays main screen</li></ul> |
+| Exceptions |  <ul><li>4. If username does not exist<ul><li>4.1. System displays error</li><li>4.2. System returns to step 1</li></ul></li></ul> |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
