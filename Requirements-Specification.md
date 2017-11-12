@@ -15,7 +15,6 @@
 14. [RespondToFollowRequest](#use-case-14---respondtofollowrequest)
 15. [ViewFollowedUserHabits](#use-case-15---viewfolloweduserhabits)
 16. [ViewMap](#use-case-16---viewmap)
-17. [ResetPassword](#use-case-17---resetpassword)
 
 ***
 
@@ -297,22 +296,5 @@
 | Includes | | 
 | Extends | | 
 | Notes | As wow factor -- you can click on a map point and view the habit event details | 
-
-***
-## USE CASE 17 - ResetPassword
-| Use Case Name | ResetPassword |
-| ------------- | -------------- |
-| Participating actors | Participant |
-| Goal | Participant can reset password if they forgot their password |
-| Trigger | On start, participant selects “Forgot Password” |
-| Preconditions | User profile exists in the database |
-| Postconditions | none |
-| Basic Flow | <ul><li>1. Participant enters in their username and the email linked to the username</li><li>2. System validates if the username is in the database and if the email matches the username</li><li>3. System sends an email to the Participant’s email regarding the reset password</li></ul> |
-| Exceptions |  <ul><li>2. If the username is invalid or the email does not match the username<ul><li>2.1. System displays error message</li><li>2.2. System returns to step 1</li></ul></li><li>3. If the system fails to send an email to the Participant’s email<ul><li>3.1. System displays error message</li><li>3.2. System terminates the use case</li></ul></li></ul> |
-| Qualities | |
-| Constraints|  |
-| Includes | | 
-| Extends | | 
-| Notes |  | 
 
 ***
