@@ -35,6 +35,8 @@
 - Use Cases 12 -- view habit history
 - Offline feature
 
+^^ **UPDATE NOV.13TH:** Above is completed. Enhancements to come are listed in the Issues tab. 
+
 ### Breakdown for Part 5 (Monday, Dec 4):
 *By Nov 19*
 - Use Case 5 -- view daily habits
