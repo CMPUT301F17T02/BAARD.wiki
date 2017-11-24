@@ -13,6 +13,13 @@
 - People with be broken up in groups of maximum 2 people, so that weight is evenly distributed. Teammates can help each other on various concepts as needed. 
 - Note "due dates" are approximate deadlines to achieve things by, that way there is buffer time when things go wrong.
 
+### WOW-Factor: _Milestones_
+- Two versions of milestones: overall milestones and streak milestones
+- _example for streak:_ Provide milestone achievement when they "swim" on the frequent days for 2 weeks straight (do not miss any days)
+- _example for overall:_ Provide milestone achievement when they "swim" 50 times.
+- Provide reminders to people when they are about to lose a streak. This would happen in the evening (4pm), so you do not bombard someone with messages in the morning in case someone planned to do it. Notifications would only start once a streak of 5 has been reached. 
+- Milestones will be shown in the habit view. Friends can see this as well.
+
 ### Grouping of concepts:
 - Profile account creation -- 2 people
 - Habit -- 2 people 
