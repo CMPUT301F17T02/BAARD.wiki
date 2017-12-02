@@ -14,10 +14,12 @@ The BAARD Habit Tracker app uses code from external libraries. Here is a list of
 
 [Robotium Solo v5.6.3](https://github.com/RobotiumTech/robotium): This library was used to implement user interface testing in the application. 
 
-[Gson v2.8.2](https://www.javadoc.io/doc/com.google.code.gson/gson/2.8.2): 
+[Gson v2.8.2](https://www.javadoc.io/doc/com.google.code.gson/gson/2.8.2): This library was used to be able to load from and save to a local file when the user is not connected and is in offline mode so the user can still create, edit, and view their habits. 
 
-10. Jjoe64; Graphview: 4.2.1
-11. Github PhilJay; MPAndroidChart: v3.0.2
-12. Junit; Junit: 4.12
-13. Jest Drroid: 2.0.1
+[Android Graphview v4.2.1](https://github.com/appsthatmatter/GraphView): This library is used to set up and view the graphs when viewing the habits and looking at the statistics for the habit events.
 
+[MPAndroidChart v3.0.2](https://github.com/PhilJay/MPAndroidChart/releases): Implemented to use the pie charts when viewing the habits.
+
+[Junit v4.12](https://github.com/junit-team/junit4/blob/master/doc/ReleaseNotes4.12.md): The unit testing in the app uses the Junit library.
+
+[Jest Droid v2.0.1](https://github.com/searchbox-io/Jest/tree/master/jest-droid): This library is used for elastic search to work with the server.
