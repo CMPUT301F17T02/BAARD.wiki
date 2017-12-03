@@ -184,11 +184,11 @@
 | ------------- | -------------- |
 | Participating actors | Participant |
 | Goal | Create new user profile |
-| Trigger | On start, participant selects "sign up" |
+| Trigger | On start, participant selects "Register" |
 | Preconditions | Not currently signed in.<br>System is connected to the network |
 | Postconditions | User profile exists in database |
 | Basic Flow | <ul><li>1. System prompts participant to enter information required to create a user profile</li><li>2. Participant enters name and username</li><li>3. System validates if the name and username exists in the database</li><li>4. New user profile is added to the database and participant is automatically signed in</li></ul> |
-| Exceptions |  <ul><li>3. If username already exists in database<ul><li>3.1. System displays error</li><li>3.2. System returns to step 1</li></ul></li><li>4. If system is unable to add new user profile to the database<ul><li>4.1. System displays error</li><li>4.2. System terminates the use case</li></ul></li></ul>|
+| Exceptions |  <ul><li>3. If username already exists in database<ul><li>3.1. System displays error</li><li>3.2. System returns to step 1</li></ul></li></ul>|
 | Qualities | |
 | Constraints|  |
 | Includes | | 
