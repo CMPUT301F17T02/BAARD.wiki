@@ -11,10 +11,12 @@
 10. [CreateNewUserProfile](#use-case-10---createnewuserprofile)
 11. [SignIntoAccount](#use-case-11---signintoaccount)
 12. [ViewHabitEventHistory](#use-case-12---viewhabiteventhistory)
-13. [AskToFollow](#use-case-13---asktofollow)
-14. [RespondToFollowRequest](#use-case-14---respondtofollowrequest)
-15. [ViewFollowedUserHabits](#use-case-15---viewfolloweduserhabits)
-16. [ViewMap](#use-case-16---viewmap)
+12. [ViewHabitEventHistory](#use-case-12---viewhabiteventhistory)
+13. [ViewAllHabits](#use-case-13---viewallhabits)
+14. [AskToFollow](#use-case-14---asktofollow)
+15. [RespondToFollowRequest](#use-case-15---respondtofollowrequest)
+16. [ViewFollowedUserHabits](#use-case-16---viewfolloweduserhabits)
+17. [ViewMap](#use-case-17---viewmap)
 
 ***
 
@@ -42,7 +44,7 @@
 | ------------- | -------------- |
 | Participating actors | Participant |
 | Goal | Delete habit from the database |
-| Trigger | Participant selects “delete” button from the All Habits View (Use Case X) or the View Habit View (Use Case 4) |
+| Trigger | Participant selects “delete” button from the All Habits View (Use Case 13) or the View Habit View (Use Case 4) |
 | Preconditions | The habit exists in the database<br>System is connected to the network |
 | Postconditions | Habit is deleted from the database associated with the participant account |
 | Basic Flow | <ul><li>1. Habit is removed from database</li></ul>|
@@ -60,7 +62,7 @@
 | ------------- | -------------- |
 | Participating actors | Participant |
 | Goal | Edit habit on the database |
-| Trigger | Participant selects “edit” button from the All Habits View (Use Case X) or the View Habit View (Use Case 4) |
+| Trigger | Participant selects “edit” button from the All Habits View (Use Case 13) or the View Habit View (Use Case 4) |
 | Preconditions | The habit exists in the database<br>System is connected to the network |
 | Postconditions | Habit’s new details are saved to the database associated with the participant account |
 | Basic Flow | <ul><li>1. System lists the details of habit  </li> <li>2. Participant edits various fields of the habit</li> <li>3. Participant presses “save” button</li> <li>4. Habit is saved in the database</li></ul> |
@@ -78,7 +80,7 @@
 | ------------- | -------------- |
 | Participating actors | Participant |
 | Goal | View habit in the database |
-| Trigger | Participant selects “view” button from the All Habits View (Use Case X), or a new Habit is created |
+| Trigger | Participant selects “view” button from the All Habits View (Use Case 13), or a new Habit is created |
 | Preconditions | The habit exists in the database<br>System is connected to the network |
 | Postconditions | None |
 | Basic Flow | <ul><li>1. System lists the details of the habit</li> <li>2. Participant views records with habit event details, statistical view, as well as milestone information.</li><li>3. Participant can optionally select any one of the displayed Habit Events to view the details of that event (Use Case 8)</li> <li>4. Participant exits view screen</li> </ul> |
@@ -230,7 +232,24 @@
 | Notes |  | 
 
 ***
-## USE CASE 13 - AskToFollow
+## USE CASE 13 - ViewAllHabits
+| Use Case Name | ViewAllHabits |
+| ------------- | -------------- |
+| Participating actors | Participant |
+| Goal | Participant view all of their created habits |
+| Trigger | Participant selects “All Habits” |
+| Preconditions | System is connected to the network |
+| Postconditions | None |
+| Basic Flow | <ul><li>1. All created Habits are displayed in no particular order</li><li>2. Participant can optionally select a Habit to view (Use Case 4), edit (Use Case 3), or delete (Use Case 2)</li><li>3. Participant exits this view</li></ul> |
+| Exceptions |  |
+| Qualities | |
+| Constraints|  |
+| Includes | | 
+| Extends | | 
+| Notes |  |
+
+***
+## USE CASE 14 - AskToFollow
 | Use Case Name | AskToFollow |
 | ------------- | -------------- |
 | Participating actors | Participant1, Participant2 |
@@ -247,7 +266,7 @@
 | Notes | Pending requests are received when a user goes back online if they were in offline mode | 
 
 ***
-## USE CASE 14 - RespondToFollowRequest
+## USE CASE 15 - RespondToFollowRequest
 | Use Case Name | RespondToFollowRequest |
 | ------------- | -------------- |
 | Participating actors | Participant1, Participant2 |
@@ -264,7 +283,7 @@
 | Notes | This is a one way follow request, accepting does not mean Participant1 is following Participant2 as well | 
 
 ***
-## USE CASE 15 - ViewFollowedUserHabits
+## USE CASE 16 - ViewFollowedUserHabits
 | Use Case Name | ViewFollowedUserHabits |
 | ------------- | -------------- |
 | Participating actors | Participant1, Participants they follow |
@@ -281,7 +300,7 @@
 | Notes |  | 
 
 ***
-## USE CASE 16 - ViewMap
+## USE CASE 17 - ViewMap
 | Use Case Name | ViewMap |
 | ------------- | -------------- |
 | Participating actors | Participant |
