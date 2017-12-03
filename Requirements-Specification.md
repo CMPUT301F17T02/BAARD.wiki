@@ -25,7 +25,7 @@
 | Participating actors | Participant |
 | Goal | Save new habit to the database |
 | Trigger | Participant selects “create new habit” button |
-| Preconditions | None |
+| Preconditions | System is connected to the network |
 | Postconditions | New habit is added to the database associated with the participant account |
 | Basic Flow | <ul><li>1. System prompts user to enter information such as title, reason, date to start, plan for what days of the week the habit should regularly occur.</li><li>2. Participant enters in corresponding information about the habit.</li><li>3. Participant presses save.</li><li>4. Habit is saved to database.</li></ul> |
 | Exceptions | <ul><li>3. If participant fails to meet the constraints for the information entered. </li><ul><li>3.1. System displays error. </li><li>3.2. System returns to step 2. </li></ul><li>4. If habit fails to save to database.</li><ul><li>4.1. System displays error.</li><li>4.2. System terminates the use case.</li></ul></ul>|
@@ -43,7 +43,7 @@
 | Participating actors | Participant |
 | Goal | Delete habit from the database |
 | Trigger | Participant selects “delete” button |
-| Preconditions | The habit exists in the database<br>The habit is viewed. (use case 4) |
+| Preconditions | The habit exists in the database<br>The habit is viewed. (use case 4)<br>System is connected to the network |
 | Postconditions | Habit is deleted from the database associated with the participant account |
 | Basic Flow | <ul><li>1. System prompts participant to make sure the habit wants to be erased. </li><li>2. Participant presses “yes”</li><li>3. Habit is removed from database</li></ul>|
 | Exceptions | <ul><li>2. If Participant presses “no”.</li><ul><li>2.1 System terminates use case</li></ul><li>3. If habit fails to remove from database.</li><ul><li>3.1. System displays error. </li><li>3.2 System terminates use case. </li></ul></ul>|
@@ -61,7 +61,7 @@
 | Participating actors | Participant |
 | Goal | Edit habit on the database |
 | Trigger | Participant selects “edit” button |
-| Preconditions | The habit exists in the database |
+| Preconditions | The habit exists in the database<br>System is connected to the network |
 | Postconditions | Habit’s new details are saved to the database associated with the participant account |
 | Basic Flow | <ul><li>1. System lists the details of habit  </li> <li>2. Participant edits various fields of the habit</li> <li>3. Participant presses “save” button</li> <li>4. Habit is saved in the database</li></ul> |
 | Exceptions | <ul><li>1. If system fails to bring up data to edit</li><ul><li>1.1. System displays error.</li><li>1.2. System terminates user case</li></ul><li>4. If system fails to save edited record to the database</li><ul><li>4.1. System displays error</li><li>4.2. System terminates use case</li></ul></ul>|
@@ -79,7 +79,7 @@
 | Participating actors | Participant |
 | Goal | View habit in the database |
 | Trigger | Participant selects “view” button |
-| Preconditions | The habit exists in the database |
+| Preconditions | The habit exists in the database<br>System is connected to the network |
 | Postconditions | None |
 | Basic Flow | <ul><li>1. System lists the details of the habit</li> <li>2. Participant views records with habit event details, statistical view, and add habit event button.<ul><li>2.1 User hits add new habit event button, takes them to add new habit event page (continued in use case 6)</li></ul></li> <li>3. Participant views record</li> <li>4. Participant exits view screen</li> </ul> |
 | Exceptions |<ul><li>1. If system fails to bring up data to view</li><ul><li>1.1 System displays error message</li><li>1.2 System goes back to previous screen</li></ul></ul>|
@@ -97,7 +97,7 @@
 | Participating actors | Participant |
 | Goal | View habits that need to be done for the day |
 | Trigger | Participant’s opens front page (or selects “today’s habits”) |
-| Preconditions | Habits for the day exist in the database |
+| Preconditions | Habits for the day exist in the database<br>System is connected to the network |
 | Postconditions | None |
 | Basic Flow | <ul><li>1. Participant selects “today’s habits”</li> <li>2. System lists all the habits that should be completed today.</li> <li>3. Participant exits view screen</li> </ul> |
 | Exceptions |<ul><li>1. If system fails to bring up data to view </li><ul><li>1.1. System displays error message</li><li>1.2. System goes back to previous screen</li></ul></ul>|
@@ -116,7 +116,7 @@
 | Goal | Record that a habit was completed |
 | Trigger | Participant selects “Add new habit event” |
 | Preconditions | The type of habit exists |
-| Postconditions | Database is updated with new habit event |
+| Postconditions | Database is updated with new habit event when device is next online |
 | Basic Flow | <ul><li>1. System prompts participant to fill required information</li><li>2. Participant selects type of habit from dropdown of options</li><li>3. Participant can add date/time completed and optional comment</li><li>4. Participant can add optional current location</li<li>5. Participant can add optional photograph</li><li>6. Participant presses “save”</li><li>7. Participant is shown a view of the completed habit event (Use Case 8).</ul> |
 | Exceptions |<ul><li>1. If system fails to bring up habits to select</li><ul><li>1.1. System displays error message</li><li>1.2. System goes back to previous screen</li></ul><li>3. If system fails to retrieve current GPS location</li><ul><li>3.1. System displays error message</li><li>3.2. System goes back to previous screen</li></ul><li>4. If system fails to save habit event in database</li><ul><li>4.1. System displays error message</li><li>4.2. System goes back to previous screen</li></ul><li>5. If photograph is larger than 65536 bytes</li><ul><li>5.1. System displays error message</li><li>5.2. System returns to step 4</li></ul>|
 | Qualities | |
@@ -134,7 +134,7 @@
 | Goal | Delete habit event |
 | Trigger | Participant selects “Delete habit event” |
 | Preconditions | The type of habit and habit event exists and the habit has to be viewed.|
-| Postconditions | Habit event and associated images/data removed from database |
+| Postconditions | Habit event and associated images/data to be removed from database when device is next online |
 | Basic Flow | <ul><li>1. System prompts participant to make sure the habit event wants to be erased.</li><li>2. Participant presses “yes”</li><li>3. Habit event is removed from database</li></ul> |
 | Exceptions |  <ul><li>2. If system fails to delete habit even from database<ul><li>2.1. System displays error</li><li>2.2. System terminates use case</li></ul></li></ul>|
 | Qualities | |
@@ -169,7 +169,7 @@
 | Goal | Edit habit event and details/image |
 | Trigger | Participant selects “edit habit event” |
 | Preconditions | The type of habit and habit event exists.|
-| Postconditions | none |
+| Postconditions | Edited fields are changed on the database when the device is next online |
 | Basic Flow | <ul><li>1. Participant can edit the date, comment, picture, and event location for the habit event</li><li>2. Participant presses “save”</li></ul> |
 | Exceptions |  <ul><li>1. If system fails to get current location if adding in that way<ul><li>1.1. System displays error</li><li>1.2. System terminates the use case</li></ul></li><li>2. If system is unable to save the changes made to the habit event to the database<ul><li>2.1. System displays error</li><li>2.2. System terminates the use case</li></ul></li></ul>|
 | Qualities | |
@@ -185,7 +185,7 @@
 | Participating actors | Participant |
 | Goal | Create new user profile |
 | Trigger | On start, participant selects "sign up" |
-| Preconditions | Not currently signed in. |
+| Preconditions | Not currently signed in.<br>System is connected to the network |
 | Postconditions | User profile exists in database |
 | Basic Flow | <ul><li>1. System prompts participant to enter information required to create a user profile</li><li>2. Participant enters name and username</li><li>3. System validates if the name and username exists in the database</li><li>4. New user profile is added to the database and participant is automatically signed in</li></ul> |
 | Exceptions |  <ul><li>3. If username already exists in database<ul><li>3.1. System displays error</li><li>3.2. System returns to step 1</li></ul></li><li>4. If system is unable to add new user profile to the database<ul><li>4.1. System displays error</li><li>4.2. System terminates the use case</li></ul></li></ul>|
@@ -202,7 +202,7 @@
 | Participating actors | Participant |
 | Goal | Participant signs into their account |
 | Trigger | On start, participant selects "sign up" |
-| Preconditions | Account must exist (username) |
+| Preconditions | Account must exist (username) <br>System is connected to the network|
 | Postconditions | Participant can access account features |
 | Basic Flow | <ul><li>1. System prompts participant to enter username</li><li>2. Participant enters in their username</li><li>3. Participant selects “sign in”</li><li>4. System validates if username is valid</li><li>5. System displays main screen</li></ul> |
 | Exceptions |  <ul><li>4. If username does not exist<ul><li>4.1. System displays error</li><li>4.2. System returns to step 1</li></ul></li></ul> |
@@ -219,8 +219,8 @@
 | Participating actors | Participant |
 | Goal | Participant view their habit event history |
 | Trigger | Participant selects “habit event history” |
-| Preconditions | Habits exist to display |
-| Postconditions | Habit event and associated images/data removed from database |
+| Preconditions | Habit events exist to display locally |
+| Postconditions | None |
 | Basic Flow | <ul><li>1. Habit events are displayed in reverse chronological order (recent are first)</li><li>2. Participant can choose to filter habit history to show a particular type of habit or based on habit events whose comment text contains a given word.</li><li>3. Participant exits this view</li></ul> |
 | Exceptions |  <ul><li>1. If system cannot pull habit history from database<ul><li>1.1. System displays error</li><li>1.2. System terminates the use case</li></ul></li><li>2. If system fails to filter based on user input<ul><li>2.1. System displays error</li><li>2.2. System returns to step 1</li></ul></li></ul> |
 | Qualities | |
@@ -236,7 +236,7 @@
 | Participating actors | Participant1, Participant2 |
 | Goal | Participant2 can view another participant’s habits |
 | Trigger | Participant1 selects “follow” of Participant2. |
-| Preconditions | Multiple participants exist.<br>Participant1 is viewing list of other users. |
+| Preconditions | Multiple participants exist.<br>Participant1 is viewing list of other users.<br>System is connected to the network |
 | Postconditions | Participant1 requests to follow Participant2 |
 | Basic Flow | <ul><li>1. Follow request is sent to Participant2</li></ul> |
 | Exceptions |  <ul><li>1. If system fails to send follow request to Participant2<ul><li>1.1. System displays error</li><li>1.2. System terminates the use case</li></ul></li></ul> |
@@ -253,7 +253,7 @@
 | Participating actors | Participant1, Participant2 |
 | Goal | Participant1 can accept/reject Participant2’s follow request |
 | Trigger | Participant1 selects “accept” or “reject” |
-| Preconditions | Follow request was sent to Participant1<br>Participant1 is viewing follow requests list |
+| Preconditions | Follow request was sent to Participant1<br>Participant1 is viewing follow requests list<br>System is connected to the network |
 | Postconditions | Participant2’s request is either deleted or approved |
 | Basic Flow | <ul><li>1. Participant1 selects Participant2’s request and chooses either “accept” or “reject”<ul><li>1.1. Upon rejection, system deletes the follow request from the list</li><li>1.2. Upon accepting, system allows Participant2 ability to view statuses of all of Participant1’s habits, as well as the most recent event.</li></ul></li><li>2. System updates follow request status and response is sent to Participant2</li></ul> |
 | Exceptions |  <ul><li>1. If system fails to reject or accept follow request from Participant2<ul><li>1.1. System displays error message</li><li>1.2. System terminates use case</li></ul></li><li>2. If system fails to send status update to Participant2<ul><li>2.1. System displays error message</li><li>2.2. System terminates use case</li></ul></li></ul> |
@@ -270,7 +270,7 @@
 | Participating actors | Participant1, Participants they follow |
 | Goal | Participant1 views habit statuses of other Participants |
 | Trigger | Participant1 selects “view other participants” |
-| Preconditions | Participant1 is following other participants |
+| Preconditions | Participant1 is following other participants<br>System is connected to the network |
 | Postconditions | none |
 | Basic Flow | <ul><li>1. System displays Participant1’s list of habit statuses (statistics about their habit, along with their most recent habit event) of the participants they are granted to follow</li><li>2. Participant1 exits this view</li></ul> |
 | Exceptions |  <ul><li>1. If system fails to retrieve list habit statuses from other participants<ul><li>1.1. System displays error</li><li>1.2. System terminates use case</li></ul></li></ul> |
@@ -287,7 +287,7 @@
 | Participating actors | Participant |
 | Goal | Participant selects “view map” |
 | Trigger | Participant selects “Delete habit event” |
-| Preconditions | At least one habit event has been assigned a location |
+| Preconditions | At least one habit event has been assigned a location<br>System is connected to the network |
 | Postconditions | none |
 | Basic Flow | <ul><li>1. System loads map with dots for habit events from their filtered habit history list</li><li>2. Participant can select “other participants” to view  the most recent habit event from each habit from who they follow</li><li>3. Participant can select “highlight” to view habit events of their own and by other participants that are within 5km of the current location</li><li>4. Participant exits this map view</li></ul> |
 | Exceptions |  <ul><li>1. If system fails to retrieve map of area<ul><li>1.1. System displays error</li><li>1.2. System terminates use case</li></ul></li><li>3. If system fails to retrieve current location<ul><li>3.1. System displays error</li><li>3.2. System returns to step 1</li></ul></li></ul> |
