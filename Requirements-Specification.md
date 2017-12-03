@@ -46,7 +46,7 @@
 | Preconditions | The habit exists in the database<br>The habit is viewed. (use case 4)<br>System is connected to the network |
 | Postconditions | Habit is deleted from the database associated with the participant account |
 | Basic Flow | <ul><li>1. System prompts participant to make sure the habit wants to be erased. </li><li>2. Participant presses “yes”</li><li>3. Habit is removed from database</li></ul>|
-| Exceptions | <ul><li>2. If Participant presses “no”.</li><ul><li>2.1 System terminates use case</li></ul><li>3. If habit fails to remove from database.</li><ul><li>3.1. System displays error. </li><li>3.2 System terminates use case. </li></ul></ul>|
+| Exceptions | <ul><li>2. If Participant presses “no”.</li><ul><li>2.1 System terminates use case</li></ul></ul>|
 | Qualities | |
 | Constraints| |
 | Includes | | 
