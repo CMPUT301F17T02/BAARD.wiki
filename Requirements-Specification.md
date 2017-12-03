@@ -120,7 +120,7 @@
 | Basic Flow | <ul><li>1. System prompts participant to fill required information</li><li>2. Participant selects type of habit from dropdown of options</li><li>3. Participant can add date/time completed and optional comment</li><li>4. Participant can add optional current location</li<li>5. Participant can add optional photograph</li><li>6. Participant presses “save”</li><li>7. Participant is shown a view of the completed habit event (Use Case 8).</ul> |
 | Exceptions |<ul><li>1. If system fails to bring up habits to select</li><ul><li>1.1. System displays error message</li><li>1.2. System goes back to previous screen</li></ul><li>3. If system fails to retrieve current GPS location</li><ul><li>3.1. System displays error message</li><li>3.2. System goes back to previous screen</li></ul><li>4. If system fails to save habit event in database</li><ul><li>4.1. System displays error message</li><li>4.2. System goes back to previous screen</li></ul><li>5. If photograph is larger than 65536 bytes</li><ul><li>5.1. System displays error message</li><li>5.2. System returns to step 4</li></ul>|
 | Qualities | |
-| Constraints| <ul><li>Cannot create habit event day to be before habit start date</li><li>Comment can have no more than 20 characters</li><li>System administrator limits storage of image to be under 65536 bytes</li></ul> |
+| Constraints| <ul><li>Cannot create habit event day to be before habit start date</li><li>Cannot create habit event day in the future</li><li>Comment can have no more than 20 characters</li><li>System administrator limits storage of image to be under 65536 bytes</li></ul> |
 | Includes | | 
 | Extends | | 
 | Notes |  | 
