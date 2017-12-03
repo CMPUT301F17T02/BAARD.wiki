@@ -201,9 +201,9 @@
 | ------------- | -------------- |
 | Participating actors | Participant |
 | Goal | Participant signs into their account |
-| Trigger | On start, participant selects "sign up" |
+| Trigger | On start, participant selects "Sign In" |
 | Preconditions | Account must exist (username) <br>System is connected to the network|
-| Postconditions | Participant can access account features |
+| Postconditions | Participant can access account features/data |
 | Basic Flow | <ul><li>1. System prompts participant to enter username</li><li>2. Participant enters in their username</li><li>3. Participant selects “sign in”</li><li>4. System validates if username is valid</li><li>5. System displays main screen</li></ul> |
 | Exceptions |  <ul><li>4. If username does not exist<ul><li>4.1. System displays error</li><li>4.2. System returns to step 1</li></ul></li></ul> |
 | Qualities | |
@@ -221,8 +221,8 @@
 | Trigger | Participant selects “habit event history” |
 | Preconditions | Habit events exist to display locally |
 | Postconditions | None |
-| Basic Flow | <ul><li>1. Habit events are displayed in reverse chronological order (recent are first)</li><li>2. Participant can choose to filter habit history to show a particular type of habit or based on habit events whose comment text contains a given word.</li><li>3. Participant exits this view</li></ul> |
-| Exceptions |  <ul><li>1. If system cannot pull habit history from database<ul><li>1.1. System displays error</li><li>1.2. System terminates the use case</li></ul></li><li>2. If system fails to filter based on user input<ul><li>2.1. System displays error</li><li>2.2. System returns to step 1</li></ul></li></ul> |
+| Basic Flow | <ul><li>1. Habit events are displayed in reverse chronological order (recent are first)</li><li>2. Participant can choose to filter habit history to show a particular type of habit or based on habit events whose comment text contains a given word.</li><li>3. Participant can optionally select a Habit Event to view (Use Case 8) or edit (Use Case 9)</li><li>4. Participant exits this view</li></ul> |
+| Exceptions |  |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
