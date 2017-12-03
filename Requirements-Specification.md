@@ -60,7 +60,7 @@
 | ------------- | -------------- |
 | Participating actors | Participant |
 | Goal | Edit habit on the database |
-| Trigger | Participant selects “edit” button |
+| Trigger | Participant selects “edit” button from the All Habits View (Use Case X) or the View Habit View (Use Case 4) |
 | Preconditions | The habit exists in the database<br>System is connected to the network |
 | Postconditions | Habit’s new details are saved to the database associated with the participant account |
 | Basic Flow | <ul><li>1. System lists the details of habit  </li> <li>2. Participant edits various fields of the habit</li> <li>3. Participant presses “save” button</li> <li>4. Habit is saved in the database</li></ul> |
@@ -78,10 +78,10 @@
 | ------------- | -------------- |
 | Participating actors | Participant |
 | Goal | View habit in the database |
-| Trigger | Participant selects “view” button |
+| Trigger | Participant selects “view” button from the All Habits View (Use Case X), or a new Habit is created |
 | Preconditions | The habit exists in the database<br>System is connected to the network |
 | Postconditions | None |
-| Basic Flow | <ul><li>1. System lists the details of the habit</li> <li>2. Participant views records with habit event details, statistical view, as well as milestone information.</li> <li>3. Participant views record</li><li>4. Participant can optionally select any one of the displayed Habit Events to view the details of that event (Use Case 8)</li> <li>5. Participant exits view screen</li> </ul> |
+| Basic Flow | <ul><li>1. System lists the details of the habit</li> <li>2. Participant views records with habit event details, statistical view, as well as milestone information.</li><li>3. Participant can optionally select any one of the displayed Habit Events to view the details of that event (Use Case 8)</li> <li>4. Participant exits view screen</li> </ul> |
 | Exceptions | |
 | Qualities | View has a visual and statistical habit status indicator to show how closely the participant is following the plan<br>View shows any milestones that the user has achieved regarding the consistency of their habit events for this habit|
 | Constraints| |
@@ -96,11 +96,11 @@
 | ------------- | -------------- |
 | Participating actors | Participant |
 | Goal | View habits that need to be done for the day |
-| Trigger | Participant’s opens front page (or selects “today’s habits”) |
+| Trigger | Participant’s opens front page (or selects “Daily Habits” button) |
 | Preconditions | Habits for the day exist in the database<br>System is connected to the network |
 | Postconditions | None |
-| Basic Flow | <ul><li>1. Participant selects “today’s habits”</li> <li>2. System lists all the habits that should be completed today.</li> <li>3. Participant exits view screen</li> </ul> |
-| Exceptions |<ul><li>1. If system fails to bring up data to view </li><ul><li>1.1. System displays error message</li><li>1.2. System goes back to previous screen</li></ul></ul>|
+| Basic Flow | <ul><li>1. Participant selects “Daily Habits”</li> <li>2. System lists all the habits that should be completed today.</li><li>3. Participant can optionally select any Habits to view/edit/delete.</li> <li>4. Participant exits view screen.</li> </ul> |
+| Exceptions | |
 | Qualities | |
 | Constraints| Only the habits for the day are shown on this screen. |
 | Includes | | 
@@ -114,16 +114,16 @@
 | ------------- | -------------- |
 | Participating actors | Participant |
 | Goal | Record that a habit was completed |
-| Trigger | Participant selects “Add new habit event” |
+| Trigger | Participant selects “Create New Habit Event” |
 | Preconditions | The type of habit exists |
 | Postconditions | Database is updated with new habit event when device is next online |
 | Basic Flow | <ul><li>1. System prompts participant to fill required information</li><li>2. Participant selects type of habit from dropdown of options</li><li>3. Participant can add date/time completed and optional comment</li><li>4. Participant can add optional current location</li<li>5. Participant can add optional photograph</li><li>6. Participant presses “save”</li><li>7. Participant is shown a view of the completed habit event (Use Case 8).</ul> |
-| Exceptions |<ul><li>1. If system fails to bring up habits to select</li><ul><li>1.1. System displays error message</li><li>1.2. System goes back to previous screen</li></ul><li>3. If system fails to retrieve current GPS location</li><ul><li>3.1. System displays error message</li><li>3.2. System goes back to previous screen</li></ul><li>4. If system fails to save habit event in database</li><ul><li>4.1. System displays error message</li><li>4.2. System goes back to previous screen</li></ul><li>5. If photograph is larger than 65536 bytes</li><ul><li>5.1. System displays error message</li><li>5.2. System returns to step 4</li></ul>|
+| Exceptions |<ul><li>5. If photograph is larger than 65536 bytes</li><ul><li>5.1. System displays error message</li><li>5.2. System returns to step 4</li></ul>|
 | Qualities | |
 | Constraints| <ul><li>Cannot create habit event day to be before habit start date</li><li>Cannot create habit event day in the future</li><li>Comment can have no more than 20 characters</li><li>System administrator limits storage of image to be under 65536 bytes</li></ul> |
 | Includes | | 
 | Extends | | 
-| Notes |  | 
+| Notes | If the system cannot find the current GPS location, map is moved to a default location and the location can be set manually | 
 
 ***
 
@@ -133,10 +133,10 @@
 | Participating actors | Participant |
 | Goal | Delete habit event |
 | Trigger | Participant selects “Delete habit event” |
-| Preconditions | The type of habit and habit event exists and the habit has to be viewed.|
+| Preconditions | The type of habit and habit event exists and the habit is being viewed (Use Case 8).|
 | Postconditions | Habit event and associated images/data to be removed from database when device is next online |
-| Basic Flow | <ul><li>1. System prompts participant to make sure the habit event wants to be erased.</li><li>2. Participant presses “yes”</li><li>3. Habit event is removed from database</li></ul> |
-| Exceptions |  <ul><li>2. If system fails to delete habit even from database<ul><li>2.1. System displays error</li><li>2.2. System terminates use case</li></ul></li></ul>|
+| Basic Flow | <li>1. Habit event is removed from database</li> |
+| Exceptions | |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -149,11 +149,11 @@
 | ------------- | -------------- |
 | Participating actors | Participant |
 | Goal | View habit event and details/image |
-| Trigger | Participant selects “view habit event” |
+| Trigger | Participant selects “View” from the View Habit Event History View (Use case 12) |
 | Preconditions | The type of habit and habit event exists.|
 | Postconditions | none |
-| Basic Flow | <ul><li>1. System displays view habit event and its details</li><li>2. Participant can view the specific habit event and all of its details</li><li>3. Participant exits</li></ul> |
-| Exceptions |  <ul><li>1. If system fails to bring up habits<ul><li>1.1. System displays error</li><li>1.2. System terminates the use case</li></ul></li><li>2. If system fails to bring up details of habit event from database<ul><li>2.1. System displays error</li><li>2.2. System terminates the use case</li></ul></li></ul>|
+| Basic Flow | <ul><li>1. System displays view habit event and its details</li><li>2. Participant can view the specific habit event and all of its details</li><li>3. Participant can optionally edit (Use Case 9) or delete (Use Case 7) the habit event</li><li>4. Participant exits</li></ul> |
+| Exceptions | |
 | Qualities | |
 | Constraints|  |
 | Includes | | 
@@ -167,16 +167,16 @@
 | ------------- | -------------- |
 | Participating actors | Participant |
 | Goal | Edit habit event and details/image |
-| Trigger | Participant selects “edit habit event” |
+| Trigger | Participant selects “Edit” from the View Habit Event View (Use Case 8) or from the Habit Event History (Use Case 12) |
 | Preconditions | The type of habit and habit event exists.|
 | Postconditions | Edited fields are changed on the database when the device is next online |
 | Basic Flow | <ul><li>1. Participant can edit the date, comment, picture, and event location for the habit event</li><li>2. Participant presses “save”</li></ul> |
-| Exceptions |  <ul><li>1. If system fails to get current location if adding in that way<ul><li>1.1. System displays error</li><li>1.2. System terminates the use case</li></ul></li><li>2. If system is unable to save the changes made to the habit event to the database<ul><li>2.1. System displays error</li><li>2.2. System terminates the use case</li></ul></li></ul>|
+| Exceptions | |
 | Qualities | |
 | Constraints| <ul><li>Cannot have two habit events on the same day</li><li>Cannot change habit event day to be before habit start date</li><li>Comment can have no more than 20 characters</li><li>System administrator limits storage of image to be under 65536 bytes</li></ul> |
 | Includes | | 
 | Extends | | 
-| Notes |  | 
+| Notes | If the system cannot find the current GPS location, map is moved to a default location and the location can be set manually | 
 
 ***
 ## USE CASE 10 - CreateNewUserProfile
