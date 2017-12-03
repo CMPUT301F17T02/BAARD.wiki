@@ -7,6 +7,8 @@
 
 **[Project Part 5](#breakdown-for-part-5-monday-dec-4)** - Complete Code - Monday, 4 December 2017, 4:00 PM
 
+**[For the Future](#for-the-future)** 
+
 ### Distribution of workload:
 - Offline capability -- discussed by entire team and implemented. 
 - Everyone is making both UI and backend for experience and even distribution of the workload.
@@ -52,3 +54,7 @@
 
 *By Nov 26*
 - Use Case 16 -- view map with habit events
+
+### For the Future:
+
+- Added functionality: messaging friends
