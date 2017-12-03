@@ -24,4 +24,5 @@ For more information about the requirements and execution, take a look at our ot
 ### [Requirements Specification](https://github.com/CMPUT301F17T02/BAARD/wiki/Requirements-Specification)
 ### [Mockup](https://github.com/CMPUT301F17T02/BAARD/wiki/Mockup)
 ### [Storyboard](https://github.com/CMPUT301F17T02/BAARD/wiki/Storyboard)
+### [Reuse Statement](https://github.com/CMPUT301F17T02/BAARD/wiki/Reuse-Statement)
 ### [Glossary and Information](https://github.com/CMPUT301F17T02/BAARD/wiki/Glossary-and-Information)
