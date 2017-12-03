@@ -64,12 +64,12 @@
 | Preconditions | The habit exists in the database<br>System is connected to the network |
 | Postconditions | Habit’s new details are saved to the database associated with the participant account |
 | Basic Flow | <ul><li>1. System lists the details of habit  </li> <li>2. Participant edits various fields of the habit</li> <li>3. Participant presses “save” button</li> <li>4. Habit is saved in the database</li></ul> |
-| Exceptions | <ul><li>1. If system fails to bring up data to edit</li><ul><li>1.1. System displays error.</li><li>1.2. System terminates user case</li></ul><li>4. If system fails to save edited record to the database</li><ul><li>4.1. System displays error</li><li>4.2. System terminates use case</li></ul></ul>|
+| Exceptions | <ul><li>3. If user has edited the fields such that they violate the constraints</li><ul><li>1.1. System displays error.</li><li>1.2. System returns to step 2</li></ul></ul>|
 | Qualities | |
 | Constraints|<ul><li>If there are existing habit events, the "habit start date" cannot be later than the first habit event.</li><li>Title must be unique</li><li>Title must be no more than 20 characters</li><li>Habit reason must be no more than 30 characters</li><li>Participant must enter the days of the week that it should regularly occur</li></ul>|
 | Includes | | 
 | Extends | | 
-| Notes | Exceptions, pre and post conditions could be different depending on whether or not data is pulled from remote or local. | 
+| Notes | | 
 
 ***
 
