@@ -28,7 +28,7 @@
 | Preconditions | System is connected to the network |
 | Postconditions | New habit is added to the database associated with the participant account |
 | Basic Flow | <ul><li>1. System prompts user to enter information such as title, reason, date to start, plan for what days of the week the habit should regularly occur.</li><li>2. Participant enters in corresponding information about the habit.</li><li>3. Participant presses save.</li><li>4. Habit is saved to database.</li></ul> |
-| Exceptions | <ul><li>3. If participant fails to meet the constraints for the information entered. </li><ul><li>3.1. System displays error. </li><li>3.2. System returns to step 2. </li></ul><li>4. If habit fails to save to database.</li><ul><li>4.1. System displays error.</li><li>4.2. System terminates the use case.</li></ul></ul>|
+| Exceptions | <ul><li>3. If participant fails to meet the constraints for the information entered. </li><ul><li>3.1. System displays error. </li><li>3.2. System returns to step 2. </li></ul></ul>|
 | Qualities | |
 | Constraints| <ul><li>Date to start must be current date or future date</li><li>Title must be unique (user cannot have two “jump rope” habits)</li><li>Title must be no more than 20 characters</li><li>Habit reason must be no more than 30 characters</li><li>Participant must enter the title, habit reason and date to start</li><li>Participant must enter the days of the week that it should regularly occur</li></ul>|
 | Includes | | 
