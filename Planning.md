@@ -28,6 +28,7 @@
 - Habit event -- 2 people 
 - Following/social -- 2 people
 - Maps -- 2 people
+- ElasticSearch -- 2 people
 
 ### Breakdown for Part 3 (Monday, Oct 23):
 - Document OOD (object oriented design) with UML diagrams (focus on important classes, interfaces and relationships)
