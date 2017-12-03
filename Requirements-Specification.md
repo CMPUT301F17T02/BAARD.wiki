@@ -11,7 +11,6 @@
 10. [CreateNewUserProfile](#use-case-10---createnewuserprofile)
 11. [SignIntoAccount](#use-case-11---signintoaccount)
 12. [ViewHabitEventHistory](#use-case-12---viewhabiteventhistory)
-12. [ViewHabitEventHistory](#use-case-12---viewhabiteventhistory)
 13. [ViewAllHabits](#use-case-13---viewallhabits)
 14. [AskToFollow](#use-case-14---asktofollow)
 15. [RespondToFollowRequest](#use-case-15---respondtofollowrequest)
