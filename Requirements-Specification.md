@@ -64,7 +64,7 @@
 | Preconditions | The habit exists in the database<br>System is connected to the network |
 | Postconditions | Habit’s new details are saved to the database associated with the participant account |
 | Basic Flow | <ul><li>1. System lists the details of habit  </li> <li>2. Participant edits various fields of the habit</li> <li>3. Participant presses “save” button</li> <li>4. Habit is saved in the database</li></ul> |
-| Exceptions | <ul><li>3. If user has edited the fields such that they violate the constraints</li><ul><li>1.1. System displays error.</li><li>1.2. System returns to step 2</li></ul></ul>|
+| Exceptions | <ul><li>3. If user has edited the fields such that they violate the constraints</li><ul><li>3.1. System displays error.</li><li>3.2. System returns to step 2</li></ul></ul>|
 | Qualities | |
 | Constraints|<ul><li>If there are existing habit events, the "habit start date" cannot be later than the first habit event.</li><li>Title must be unique</li><li>Title must be no more than 20 characters</li><li>Habit reason must be no more than 30 characters</li><li>Participant must enter the days of the week that it should regularly occur</li></ul>|
 | Includes | | 
@@ -81,9 +81,9 @@
 | Trigger | Participant selects “view” button |
 | Preconditions | The habit exists in the database<br>System is connected to the network |
 | Postconditions | None |
-| Basic Flow | <ul><li>1. System lists the details of the habit</li> <li>2. Participant views records with habit event details, statistical view, and add habit event button.<ul><li>2.1 User hits add new habit event button, takes them to add new habit event page (continued in use case 6)</li></ul></li> <li>3. Participant views record</li> <li>4. Participant exits view screen</li> </ul> |
-| Exceptions |<ul><li>1. If system fails to bring up data to view</li><ul><li>1.1 System displays error message</li><li>1.2 System goes back to previous screen</li></ul></ul>|
-| Qualities | View has a visual and statistical habit status indicator to show how closely the participant is following the plan|
+| Basic Flow | <ul><li>1. System lists the details of the habit</li> <li>2. Participant views records with habit event details, statistical view, as well as milestone information.</li> <li>3. Participant views record</li><li>4. Participant can optionally select any one of the displayed Habit Events to view the details of that event (Use Case 8)</li> <li>5. Participant exits view screen</li> </ul> |
+| Exceptions | |
+| Qualities | View has a visual and statistical habit status indicator to show how closely the participant is following the plan<br>View shows any milestones that the user has achieved regarding the consistency of their habit events for this habit|
 | Constraints| |
 | Includes | | 
 | Extends | | 
