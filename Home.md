@@ -11,6 +11,11 @@
 **D**aniel Choi (minsoung)
 
 
+## Promotional Video
+See the promotional video for this app at the following link:
+https://www.youtube.com/watch?v=fis6zOjFHlE&feature=youtu.be
+
+
 ## Goal
 
 "You are to design and implement a simple, attractive, and easy-to-use Android application to satisfy the follow goals. Your design must be flexible enough to allow developers to extend or migrate it.
