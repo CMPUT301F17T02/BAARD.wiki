@@ -28,7 +28,7 @@ A geographical map of the surrounding area. The Map can be used to view the loca
 Example: Provide milestone achievement when they "swim" on the frequent days for 2 weeks straight (do not miss any days).
 
 ### Overall Milestone
-This will be set at 5, 10, 15, 25, 50, 100, 150, 200, 250 ...
+This will be set at 5, 10, 25, 50, 100, 150, 200, 250 ...
 Example: Provide milestone achievement when they "swim" 50 times.
 
 ***
