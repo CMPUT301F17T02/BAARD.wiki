@@ -26,7 +26,6 @@
 | Participating actors | Participant |
 | Goal | Save new habit to the database |
 | Trigger | Participant selects “create new habit” button |
-| Preconditions | System is connected to the network |
 | Postconditions | New habit is added to the database associated with the participant account |
 | Basic Flow | <ul><li>1. System prompts user to enter information such as title, reason, date to start, plan for what days of the week the habit should regularly occur.</li><li>2. Participant enters in corresponding information about the habit.</li><li>3. Participant presses save.</li><li>4. Habit is saved to database.</li><li>5. Habit information is shown to the user (Use Case 4)</li></ul> |
 | Exceptions | <ul><li>3. If participant fails to meet the constraints for the information entered: </li><ul><li>3.1. System displays error. </li><li>3.2. System returns to step 2. </li></ul></ul>|
@@ -44,7 +43,7 @@
 | Participating actors | Participant |
 | Goal | Delete habit from the database |
 | Trigger | Participant selects “delete” button from the All Habits View (Use Case 13) or the View Habit View (Use Case 4) |
-| Preconditions | The habit exists in the database<br>System is connected to the network |
+| Preconditions | The habit exists in the database|
 | Postconditions | Habit is deleted from the database associated with the participant account |
 | Basic Flow | <ul><li>1. Habit is removed from database</li></ul>|
 | Exceptions | |
@@ -62,7 +61,7 @@
 | Participating actors | Participant |
 | Goal | Edit habit on the database |
 | Trigger | Participant selects “edit” button from the All Habits View (Use Case 13) or the View Habit View (Use Case 4) |
-| Preconditions | The habit exists in the database<br>System is connected to the network |
+| Preconditions | The habit exists in the database |
 | Postconditions | Habit’s new details are saved to the database associated with the participant account |
 | Basic Flow | <ul><li>1. System lists the details of habit  </li> <li>2. Participant edits various fields of the habit</li> <li>3. Participant presses “save” button</li> <li>4. Habit is saved in the database</li></ul> |
 | Exceptions | <ul><li>3. If user has edited the fields such that they violate the constraints</li><ul><li>3.1. System displays error.</li><li>3.2. System returns to step 2</li></ul></ul>|
@@ -80,7 +79,7 @@
 | Participating actors | Participant |
 | Goal | View habit in the database |
 | Trigger | Participant selects “view” button from the All Habits View (Use Case 13), or a new Habit is created |
-| Preconditions | The habit exists in the database<br>System is connected to the network |
+| Preconditions | The habit exists in the database|
 | Postconditions | None |
 | Basic Flow | <ul><li>1. System lists the details of the habit</li> <li>2. Participant views records with habit event details, statistical view, as well as milestone information.</li><li>3. Participant can optionally select any one of the displayed Habit Events to view the details of that event (Use Case 8)</li> <li>4. Participant exits view screen</li> </ul> |
 | Exceptions | |
@@ -98,7 +97,7 @@
 | Participating actors | Participant |
 | Goal | View habits that need to be done for the day |
 | Trigger | Participant’s opens front page (or selects “Daily Habits” button) |
-| Preconditions | Habits for the day exist in the database<br>System is connected to the network |
+| Preconditions | Habits for the day exist in the database |
 | Postconditions | None |
 | Basic Flow | <ul><li>1. Participant selects “Daily Habits”</li> <li>2. System lists all the habits that should be completed today.</li><li>3. Participant can optionally select any Habits to view/edit/delete.</li> <li>4. Participant exits view screen.</li> </ul> |
 | Exceptions | |
@@ -156,7 +155,7 @@
 | Basic Flow | <ul><li>1. System displays view habit event and its details</li><li>2. Participant can view the specific habit event and all of its details</li><li>3. Participant can optionally edit (Use Case 9) or delete (Use Case 7) the habit event</li><li>4. Participant exits</li></ul> |
 | Exceptions | |
 | Qualities | |
-| Constraints|  |
+| Constraints| |
 | Includes | | 
 | Extends | | 
 | Notes |  | 
@@ -203,7 +202,7 @@
 | Participating actors | Participant |
 | Goal | Participant signs into their account |
 | Trigger | On start, participant selects "Sign In" |
-| Preconditions | Account must exist (username) <br>System is connected to the network|
+| Preconditions | Account must exist (username) <br>System is connected to the network IF not previously logged into the phone|
 | Postconditions | Participant can access account features/data |
 | Basic Flow | <ul><li>1. System prompts participant to enter username</li><li>2. Participant enters in their username</li><li>3. Participant selects “sign in”</li><li>4. System validates if username is valid</li><li>5. System displays main screen</li></ul> |
 | Exceptions |  <ul><li>4. If username does not exist<ul><li>4.1. System displays error</li><li>4.2. System returns to step 1</li></ul></li></ul> |
@@ -290,7 +289,7 @@
 | Trigger | Participant1 selects “view other participants” |
 | Preconditions | Participant1 is following other participants<br>System is connected to the network |
 | Postconditions | none |
-| Basic Flow | <ul><li>1. System displays Participant1’s list of habit statuses (statistics about their habit, along with their most recent habit event) of the participants they are granted to follow</li><li>2. Participant1 exits this view</li></ul> |
+| Basic Flow | <ul><li>1. System displays Participant1’s list of friends that they are following. </li><li>2. Participant1 chooses a participant. </li><li>3. System shows their list of habits. </li><li>4. Participant chooses a status to view. </li><li>5. System shows that habit status (statistics about their habit, along with their most recent habit event)</li><li>6. Participant1 exits this view</li></ul> |
 | Exceptions |  <ul><li>1. If system fails to retrieve list habit statuses from other participants<ul><li>1.1. System displays error</li><li>1.2. System terminates use case</li></ul></li></ul> |
 | Qualities | |
 | Constraints| <ul><li>Need to be online to view other participants and their activity</li><li>List is ordered by participant identifier then habit title</li></ul> |
@@ -307,12 +306,12 @@
 | Trigger | Participant selects “Delete habit event” |
 | Preconditions | At least one habit event has been assigned a location<br>System is connected to the network |
 | Postconditions | none |
-| Basic Flow | <ul><li>1. System loads map with dots for habit events from their filtered habit history list</li><li>2. Participant can select “other participants” to view  the most recent habit event from each habit from who they follow</li><li>3. Participant can select “highlight” to view habit events of their own and by other participants that are within 5km of the current location</li><li>4. Participant exits this map view</li></ul> |
-| Exceptions |  <ul><li>1. If system fails to retrieve map of area<ul><li>1.1. System displays error</li><li>1.2. System terminates use case</li></ul></li><li>3. If system fails to retrieve current location<ul><li>3.1. System displays error</li><li>3.2. System returns to step 1</li></ul></li></ul> |
+| Basic Flow | <ul><li>1. System loads map with dots for habit events from their filtered habit history list (or entire history if filtered list not set)</li><li>2. Participant can select “other participants” to view  the most recent habit event from each habit from who they follow</li><li>3. Participant can select “highlight” to view habit events of their own and by other participants that are within 5km of the current location</li><li>4. Participant exits this map view</li></ul> |
+| Exceptions |  <ul><li>1. If system fails to retrieve map of area<ul><li>1.1. System displays error</li><li>1.2. System terminates use case</li></ul></li></ul> |
 | Qualities | |
-| Constraints| <ul><li>Need to be online to view locations of followed user’s activity</li><li>Would need a local map to view locations of personal activities if offline</li><ul> |
+| Constraints| <ul><li>Need to be online to view locations of followed user’s activity</li><ul> |
 | Includes | | 
 | Extends | | 
-| Notes | As wow factor -- you can click on a map point and view the habit event details | 
+| Notes | You can click on a map point and view the habit event details, then press the google maps icon to connect to google maps and navigate you to the area. | 
 
 ***
