@@ -14,7 +14,7 @@
 ## Promotional Video
 See the promotional video for this app at the following link:
 
-https://www.youtube.com/watch?v=fis6zOjFHlE&feature=youtu.be
+https://www.youtube.com/watch?v=NePsnyxneJw&feature=youtu.be
 
 
 ## Goal
