@@ -59,3 +59,7 @@
 ### For the Future:
 
 - Added functionality: messaging friends
+
+### PLEASE NOTE: 
+
+- For test cases to run properly, please build and run the app first. Go to add an image on a habit event, and also go to the maps view to allow permissions for accessing device storage and device location, respectively. Thank you.
