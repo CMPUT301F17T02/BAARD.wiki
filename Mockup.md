@@ -21,3 +21,5 @@ Done with Draw.io. PNG connected. Image version below.
 # This is the explore friends mockup
 
 ![](doc/Explore_Friends_Mockup.png)
+
+_Please note that the UI has been slightly upgraded since this page was rendered._
